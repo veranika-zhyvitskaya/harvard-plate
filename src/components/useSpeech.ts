@@ -21,7 +21,7 @@ const SR: Ctor | undefined =
 
 export const speechSupported = Boolean(SR)
 
-export function useSpeech(onText: (text: string) => void) {
+export function useSpeech(onText: (text: string) => void, onStart?: () => void) {
   const [listening, setListening] = useState(false)
   const [error, setError] = useState<string | null>(null)
   const rec = useRef<SpeechRecognitionLike | null>(null)
@@ -29,6 +29,7 @@ export function useSpeech(onText: (text: string) => void) {
   function start() {
     if (!SR) return
     setError(null)
+    onStart?.()
     const r = new SR()
     r.lang = 'ru-RU'
     r.interimResults = true

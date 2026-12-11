@@ -37,8 +37,8 @@ export function Chip(props: { pressed: boolean; onClick: () => void; children: R
   )
 }
 
-export function MicButton(props: { onText: (t: string) => void }) {
-  const s = useSpeech(props.onText)
+export function MicButton(props: { onText: (t: string) => void; onStart?: () => void }) {
+  const s = useSpeech(props.onText, props.onStart)
   if (!s.supported) return null
   return (
     <>

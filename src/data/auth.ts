@@ -23,7 +23,9 @@ export function useSession(): { session: Session | null; loading: boolean } {
 
 /** Понятные сообщения вместо технических (БП-7: без давления, по-русски). */
 export function humanError(e: unknown): string {
-  const msg = e instanceof Error ? e.message : String(e)
+  // Ошибки Supabase (PostgrestError) — не Error, но с полем message.
+  const msg = e instanceof Error ? e.message : typeof e === 'object' && e && 'message' in e ? String((e as { message: unknown }).message) : String(e)
+  if (/meals_one_main_per_day|duplicate key/i.test(msg)) return 'Этот приём пищи за день уже записан. Откройте его из списка и допишите.'
   if (/invalid login credentials/i.test(msg)) return 'Неверный email или пароль.'
   if (/email not confirmed/i.test(msg)) return 'Почта не подтверждена. Подтвердите её в панели Supabase.'
   if (/failed to fetch|network/i.test(msg)) return 'Нет связи с сервером. Проверьте интернет и попробуйте ещё раз.'
@@ -39,4 +41,10 @@ export async function signIn(email: string, password: string) {
 
 export async function signOut() {
   await supabase?.auth.signOut()
+  // Личные данные на устройстве (кэш профиля, черновики) после выхода не нужны.
+  try {
+    Object.keys(localStorage).filter((k) => k.startsWith('hp:')).forEach((k) => localStorage.removeItem(k))
+  } catch {
+    /* нет хранилища */
+  }
 }

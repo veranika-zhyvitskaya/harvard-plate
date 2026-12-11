@@ -158,6 +158,11 @@ function parseFragment(fragment: string, cands: Candidate[], lists?: UserList[])
   ]
 }
 
+/** Метки списков для уже сохранённой позиции (FR-13). */
+export function labelsFor(label: string, lists: UserList[] = []): string[] {
+  return listLabelsFor(stemWords(label), lists)
+}
+
 export function parse(text: string, ctx: ParseContext): ParsedItem[] {
   const cands = buildCandidates(ctx.lexicon)
   return mergeNamedPairs(splitWithSeparators(text), cands).flatMap((f) => parseFragment(f, cands, ctx.lists))

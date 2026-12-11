@@ -15,3 +15,13 @@ export function useRoute(): string {
   }, [])
   return route
 }
+
+/** «/meal?date=2026-12-11&type=lunch» → путь и параметры. */
+export function splitRoute(route: string): { path: string; params: URLSearchParams } {
+  const i = route.indexOf('?')
+  return i < 0 ? { path: route, params: new URLSearchParams() } : { path: route.slice(0, i), params: new URLSearchParams(route.slice(i + 1)) }
+}
+
+export function go(hash: string) {
+  window.location.hash = hash
+}

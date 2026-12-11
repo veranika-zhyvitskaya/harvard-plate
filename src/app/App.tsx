@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { useRoute } from './router'
+import { splitRoute, useRoute } from './router'
 import { TodayScreen } from '../screens/Today'
 import { StatsScreen } from '../screens/Stats'
 import { ProfileScreen } from '../screens/Profile'
@@ -7,6 +7,8 @@ import { LoginScreen } from '../screens/Login'
 import { OnboardingScreen } from '../screens/Onboarding'
 import { ListsScreen } from '../screens/Lists'
 import { AboutScreen } from '../screens/About'
+import { MealEntryScreen } from '../screens/MealEntry'
+import { useLexicon } from '../data/useLexicon'
 import { isConfigured } from '../data/supabase'
 import { humanError, useSession } from '../data/auth'
 import { loadProfile } from '../data/profile'
@@ -23,10 +25,22 @@ export function App() {
   const { session, loading } = useSession()
   const [profile, setProfile] = useState<ProfileRow | null>(null)
   const [error, setError] = useState<string | null>(null)
+  const lexicon = useLexicon(profile?.onboarding_done ? session?.user.id : undefined)
 
   useEffect(() => {
     setProfile(null)
-    if (session) loadProfile().then(setProfile).catch((e) => setError(humanError(e)))
+    if (!session) return
+    const cacheKey = `hp:profile:${session.user.id}`
+    // Профиль кэшируется на устройстве: без сети приложение открывается, а ввод сохраняется черновиком.
+    let cached: ProfileRow | null = null
+    try { cached = JSON.parse(localStorage.getItem(cacheKey) ?? 'null') } catch { cached = null }
+    if (cached) setProfile(cached)
+    loadProfile()
+      .then((p) => {
+        setProfile(p)
+        try { localStorage.setItem(cacheKey, JSON.stringify(p)) } catch { /* нет хранилища */ }
+      })
+      .catch((e) => { if (!cached) setError(humanError(e)) })
   }, [session?.user.id])
 
   if (!isConfigured) {
@@ -44,9 +58,10 @@ export function App() {
   if (!profile) return <div className="app"><main className="screen muted">Загружаем профиль…</main></div>
   if (!profile.onboarding_done) return <div className="app"><OnboardingScreen profile={profile} onDone={setProfile} /></div>
 
+  const { path, params } = splitRoute(route)
   let screen
   if (route.startsWith('/stats')) screen = <StatsScreen />
-  else if (route.startsWith('/profile')) screen = <ProfileScreen profile={profile} onSaved={setProfile} />
+  else if (route.startsWith('/profile')) screen = <ProfileScreen profile={profile} onSaved={(p) => { setProfile(p); try { localStorage.setItem(`hp:profile:${session.user.id}`, JSON.stringify(p)) } catch { /* нет хранилища */ } }} />
   else if (route.startsWith('/lists')) screen = <ListsScreen />
   else if (route.startsWith('/about')) screen = <AboutScreen />
   else if (route.startsWith('/my-foods'))
@@ -56,9 +71,11 @@ export function App() {
         <section className="card muted">Появится в задаче 4.3.</section>
       </main>
     )
-  else screen = <TodayScreen />
+  else if (path === '/meal')
+    screen = <MealEntryScreen key={route} lexicon={lexicon} date={params.get('date') ?? undefined} type={params.get('type') ?? undefined} id={params.get('id') ?? undefined} />
+  else screen = <TodayScreen key={route} profile={profile} lexicon={lexicon} date={params.get('date') ?? undefined} />
 
-  const tab = ['/lists', '/about', '/my-foods'].some((p) => route.startsWith(p)) ? '/profile' : route
+  const tab = ['/lists', '/about', '/my-foods'].some((p) => route.startsWith(p)) ? '/profile' : path === '/meal' ? '/today' : route
   return (
     <div className="app">
       {screen}
