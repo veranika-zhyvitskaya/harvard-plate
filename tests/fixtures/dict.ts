@@ -1,0 +1,40 @@
+// Небольшой тестовый словарь. Значения калорийности близки к FoodData Central,
+// но это фикстура для тестов логики, а не рабочий словарь (он в /dictionary).
+import type { DictEntry } from '../../src/domain/types'
+
+export const DICT: DictEntry[] = [
+  { id: 'buckwheat', name: 'гречка', synonyms: ['гречневая каша', 'греча'], kind: 'product', group: 'whole_grains', plate_share: 0.25, kcal_portion: 166, recommendable: true },
+  { id: 'brown_rice', name: 'бурый рис', synonyms: [], kind: 'product', group: 'whole_grains', plate_share: 0.25, kcal_portion: 200, recommendable: true },
+  { id: 'chicken', name: 'курица', synonyms: ['куриная грудка'], kind: 'product', group: 'protein', plate_share: 0.25, kcal_portion: 200, recommendable: true },
+  { id: 'fish', name: 'запечённая рыба', synonyms: ['рыба'], kind: 'product', group: 'protein', plate_share: 0.25, kcal_portion: 220, recommendable: true, flags: ['healthy_fat'] },
+  { id: 'cucumber', name: 'огурец', synonyms: ['огурцы', 'огурца', 'огурчик'], kind: 'product', group: 'vegetables', plate_share: 0.08, kcal_portion: 18, countable: true },
+  { id: 'egg', name: 'яйцо', synonyms: ['яйца', 'яиц'], kind: 'product', group: 'protein', plate_share: 0.07, kcal_portion: 72, countable: true },
+  { id: 'egg_fried', name: 'яичница', synonyms: ['жареное яйцо', 'жареные яйца'], kind: 'product', group: 'protein', plate_share: 0.07, kcal_portion: 90, countable: true, flags: ['fried'] },
+  { id: 'cutlet_semi', name: 'куриная котлета', synonyms: ['котлета', 'котлеты', 'котлет'], kind: 'product', group: 'protein', plate_share: 0.1, kcal_portion: 160, countable: true, flags: ['processed'] },
+  { id: 'potato', name: 'картофель', synonyms: ['картошка'], kind: 'product', group: 'outside', plate_share: 0.25, kcal_portion: 150 },
+  { id: 'sausage', name: 'колбаса', synonyms: [], kind: 'product', group: 'outside', plate_share: 0.1, kcal_portion: 150, flags: ['processed'] },
+  { id: 'peas', name: 'зелёный горошек', synonyms: ['горошек'], kind: 'product', group: 'vegetables', plate_share: 0.1, kcal_portion: 60 },
+  { id: 'mayo', name: 'майонез', synonyms: [], kind: 'product', group: 'outside', plate_share: 0.02, kcal_portion: 100 },
+  { id: 'cabbage_salad', name: 'салат из капусты', synonyms: [], kind: 'product', group: 'vegetables', plate_share: 0.25, kcal_portion: 60, recommendable: true },
+  { id: 'baked_pepper', name: 'запечённый перец', synonyms: [], kind: 'product', group: 'vegetables', plate_share: 0.25, kcal_portion: 50, recommendable: true },
+  { id: 'broccoli', name: 'брокколи', synonyms: [], kind: 'product', group: 'vegetables', plate_share: 0.2, kcal_portion: 35, recommendable: true },
+  { id: 'carrot', name: 'морковь', synonyms: ['морковка'], kind: 'product', group: 'vegetables', plate_share: 0.1, kcal_portion: 25, countable: true, recommendable: true },
+  { id: 'apple', name: 'яблоко', synonyms: ['яблоки'], kind: 'product', group: 'fruits', plate_share: 0.15, kcal_portion: 80, countable: true, recommendable: true },
+  { id: 'pear', name: 'груша', synonyms: ['груши'], kind: 'product', group: 'fruits', plate_share: 0.15, kcal_portion: 90, countable: true, recommendable: true },
+  { id: 'nuts', name: 'орехи', synonyms: ['грецкие орехи'], kind: 'product', group: 'protein', plate_share: 0.05, kcal_portion: 190, recommendable: true, flags: ['healthy_fat'] },
+  { id: 'chocolate', name: 'шоколад', synonyms: [], kind: 'product', group: 'outside', plate_share: 0.05, kcal_portion: 270, flags: ['sweet'], recommendable: true },
+  { id: 'milk', name: 'молоко', synonyms: [], kind: 'product', group: 'protein', plate_share: 0.1, kcal_portion: 120 },
+  { id: 'cream_cheese', name: 'творожный сыр', synonyms: [], kind: 'product', group: 'protein', plate_share: 0.05, kcal_portion: 70 },
+  { id: 'salad', name: 'салат', synonyms: [], kind: 'dish', ambiguous: true },
+  { id: 'soup', name: 'суп', synonyms: [], kind: 'dish', ambiguous: true },
+  {
+    id: 'olivier', name: 'оливье', synonyms: ['салат оливье'], kind: 'dish', plate_share: 0.5, kcal_portion: 400,
+    composition: [
+      { id: 'potato', share: 0.35 }, { id: 'sausage', share: 0.2 }, { id: 'egg', share: 0.2 },
+      { id: 'peas', share: 0.15 }, { id: 'mayo', share: 0.1 },
+    ],
+  },
+  { id: 'water', name: 'вода', synonyms: [], kind: 'drink', kcal_100ml: 0 },
+  { id: 'juice', name: 'сок', synonyms: [], kind: 'drink', kcal_100ml: 45, flags: ['sweet'] },
+  { id: 'coffee_milk', name: 'кофе с молоком', synonyms: [], kind: 'drink', kcal_100ml: 30 },
+]
