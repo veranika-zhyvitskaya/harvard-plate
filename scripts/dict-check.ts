@@ -32,8 +32,9 @@ for (const e of entries) {
   if (e.ambiguous) continue
   if (e.kind === 'product' && !GROUPS.includes(e.group!)) errors.push(`${at}: неверная группа ${e.group}`)
   if (e.kind === 'dish' && !e.composition?.length && !e.group) errors.push(`${at}: у блюда нет ни состава, ни группы`)
-  if (typeof e.plate_share !== 'number' || e.plate_share <= 0 || e.plate_share > 1)
-    errors.push(`${at}: plate_share должен быть в (0; 1]`)
+  // 0 — масла, соусы, сахар: калории есть, места на тарелке нет.
+  if (typeof e.plate_share !== 'number' || e.plate_share < 0 || e.plate_share > 1)
+    errors.push(`${at}: plate_share должен быть в [0; 1]`)
   if (typeof e.kcal_portion !== 'number' || e.kcal_portion < 0) errors.push(`${at}: нет kcal_portion`)
   if (e.kcal_100g != null && e.portion_g != null && e.kcal_portion != null) {
     const expected = (e.kcal_100g * e.portion_g) / 100
@@ -54,7 +55,8 @@ for (const e of entries) {
 const seen = new Map<string, string>()
 for (const e of entries) {
   for (const n of [e.name, ...e.synonyms]) {
-    const key = stemWords(n).join(' ')
+    // Напитки разбираются отдельно от еды, поэтому «молоко»-напиток и «молоко»-продукт не конфликтуют.
+    const key = (e.kind === 'drink' ? 'drink:' : 'food:') + stemWords(n).join(' ')
     const prev = seen.get(key)
     if (prev && prev !== e.id) errors.push(`синоним «${n}» ведёт и к ${prev}, и к ${e.id}`)
     seen.set(key, e.id)

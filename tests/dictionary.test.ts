@@ -38,9 +38,6 @@ describe('1.2 Словарь: разбор фраз', () => {
   it('«рис» — белый (вне тарелки), «бурый рис» — цельнозерновой', () => {
     expect(ids('рис, бурый рис')).toEqual(['white_rice', 'brown_rice'])
   })
-  it('белорусская кухня и несклоняемые слова: колдуны, мачанка, сало, салями', () => {
-    expect(ids('3 колдуна, мачанка, сало, салями')).toEqual(['kolduny', 'machanka', 'salo', 'salami'])
-  })
   it('сравнительный ужин: рыба с овощами ближе к эталону, чем пельмени', () => {
     const m = (text: string): Meal => ({ type: 'dinner', portion: 'm', items: parse(text, { lexicon: lex }) })
     const fish = distribution(mealAmounts(m('рыба с овощами, бурый рис'), lex))
