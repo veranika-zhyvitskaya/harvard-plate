@@ -173,18 +173,29 @@ const CLARIFY_EXTRA: Record<string, string[]> = {
   salad: ['olivier', 'vinegret', 'greek_salad', 'caesar', 'herring_coat', 'mimosa'],
 }
 
-export function clarifyOptions(refId: string, lex: Lexicon): { id: string; name: string }[] {
+export interface ClarifyOption {
+  id: string
+  name: string
+  source: 'dict' | 'user'
+}
+
+/** Сначала личные блюда со словом в названии («мой салат»), потом словарь (FR-29а). */
+export function clarifyOptions(refId: string, lex: Lexicon): ClarifyOption[] {
   const base = lex.dict.get(refId)
   if (!base) return []
   const word = base.name.toLowerCase().slice(0, 4)
+  const hasWord = (names: string[]) => names.some((n) => n.toLowerCase().split(/\s+/).some((w) => w.startsWith(word)))
+  const own: ClarifyOption[] = [...lex.userFoods.values()]
+    .filter((u) => hasWord([u.name, ...u.synonyms]))
+    .map((u) => ({ id: u.id, name: u.name, source: 'user' }))
   const ids = new Set(CLARIFY_EXTRA[refId] ?? [])
   for (const e of lex.dict.values()) {
     if (e.kind === 'drink' || e.ambiguous || e.id === refId) continue
-    if ([e.name, ...e.synonyms].some((n) => n.toLowerCase().split(/\s+/).some((w) => w.startsWith(word)))) ids.add(e.id)
+    if (hasWord([e.name, ...e.synonyms])) ids.add(e.id)
   }
-  return [...ids]
+  const dict: ClarifyOption[] = [...ids]
     .map((id) => lex.dict.get(id))
     .filter((e): e is NonNullable<typeof e> => !!e)
-    .map((e) => ({ id: e.id, name: e.name }))
-    .slice(0, 12)
+    .map((e) => ({ id: e.id, name: e.name, source: 'dict' }))
+  return [...own, ...dict].slice(0, 14)
 }

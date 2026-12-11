@@ -3,6 +3,14 @@ import { useEffect, useState } from 'react'
 import { saveProfile, toDomainProfile } from '../data/profile'
 import type { ProfileRow } from '../data/profile'
 import { humanError, signOut } from '../data/auth'
+import { pendingDrafts } from '../data/draft'
+
+/** Перед выходом предупредить о несохранённом вводе: при выходе он удаляется с устройства. */
+function confirmSignOut() {
+  const drafts = pendingDrafts()
+  if (drafts.length && !window.confirm(`Есть несохранённый ввод: ${drafts.join('; ')}. При выходе он удалится. Выйти?`)) return
+  signOut()
+}
 import { dayNorm } from '../domain/norm'
 import { AboutMeForm, GoalsForm } from '../components/ProfileForms'
 import { ErrorBox } from '../components/ui'
@@ -67,7 +75,7 @@ export function ProfileScreen(props: { profile: ProfileRow; onSaved: (p: Profile
         <a href="#/my-foods">Мои продукты и блюда <span>›</span></a>
         <a href="#/about">О приложении и источниках <span>›</span></a>
       </nav>
-      <button className="secondary" onClick={signOut}>Выйти</button>
+      <button className="secondary" onClick={confirmSignOut}>Выйти</button>
     </main>
   )
 }

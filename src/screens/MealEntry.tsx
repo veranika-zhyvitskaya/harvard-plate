@@ -9,8 +9,10 @@ import { parse } from '../domain/parser'
 import { MAIN_MEALS } from '../domain/types'
 import type { MealType, ParsedItem, Portion } from '../domain/types'
 import {
-  clarifyOptions, dateLabel, defaultMealType, itemGroupLabel, itemKcalRounded, MEAL_ACC, MEAL_LABEL, mealView, todayISO,
+  clarifyOptions, dateLabel, defaultMealType, itemGroupLabel, MEAL_ACC, MEAL_LABEL, mealView, todayISO,
 } from '../domain/day'
+import { emptyInput } from '../domain/userFood'
+import { UserFoodForm } from '../components/UserFoodForm'
 import type { StoredMeal } from '../domain/day'
 import { PlateDonut, GROUP_COLOR } from '../components/PlateDonut'
 import { ErrorBox, MicButton, Segmented } from '../components/ui'
@@ -124,6 +126,22 @@ export function MealEntryScreen(props: { lexicon: LexiconState; date?: string; t
     if (patch === null) setOpen(null)
   }
 
+  /** «Салат» → «огурцы, помидоры, масло» (FR-29а): одна позиция заменяется разбором. */
+  function replaceWith(i: number, text: string) {
+    const parsed = parse(text, { lexicon: lex, lists }).filter((p) => p.refId !== items[i].refId)
+    if (!parsed.length) return
+    setItems((prev) => [...prev.slice(0, i), ...parsed, ...prev.slice(i + 1)])
+    setOpen(null)
+  }
+
+  /** Описанное слово (FR-26) становится личным продуктом в этой позиции и в нераспознанных с тем же словом. */
+  function described(i: number, foodId: string) {
+    const label = items[i].label
+    setItems((prev) => prev.map((it, k) => (k === i || (it.source === 'unknown' && it.label === label)
+      ? { ...it, source: 'user', refId: foodId, needsClarification: undefined, portionOverride: undefined } : it)))
+    setOpen(null)
+  }
+
   async function save() {
     setBusy(true)
     setError(null)
@@ -197,8 +215,9 @@ export function MealEntryScreen(props: { lexicon: LexiconState; date?: string; t
       {items.length > 0 && (
         <section className="card items" aria-label="Разбор">
           {items.map((it, i) => (
-            <ItemRow key={i} item={it} open={open === i} portion={portion} lexicon={props.lexicon}
-              onToggle={() => setOpen(open === i ? null : i)} onChange={(p) => update(i, p)} />
+            <ItemRow key={i} item={it} open={open === i} lexicon={props.lexicon}
+              onToggle={() => setOpen(open === i ? null : i)} onChange={(p) => update(i, p)}
+              onReplace={(t) => replaceWith(i, t)} onDescribed={(id) => described(i, id)} />
           ))}
         </section>
       )}
@@ -215,8 +234,9 @@ export function MealEntryScreen(props: { lexicon: LexiconState; date?: string; t
         <section className="card plate-mini" aria-label="Тарелка приёма пищи">
           <PlateDonut dist={view.plate.dist} deviation={view.plate.deviation} size={76} caption={false} />
           <div className="stack-xs">
-            <div><strong>≈ {view.kcal.toLocaleString('ru-RU')} ккал</strong></div>
-            {view.plate.deviation != null && <div className="muted">{Math.round(view.plate.deviation)} п. п. от эталона</div>}
+            {view.plate.deviation != null
+              ? <div><strong>{Math.round(view.plate.deviation)} п. п.</strong> <span className="muted">от эталона</span></div>
+              : <div className="muted">Пока нечего положить на тарелку.</div>}
             {lowVeg && <div>Овощей мало для своей доли тарелки.</div>}
           </div>
         </section>
@@ -240,22 +260,25 @@ export function MealEntryScreen(props: { lexicon: LexiconState; date?: string; t
 function ItemRow(props: {
   item: ParsedItem
   open: boolean
-  portion: Portion
   lexicon: LexiconState
   onToggle: () => void
   onChange: (p: Partial<ParsedItem> | null) => void
+  onReplace: (text: string) => void
+  onDescribed: (foodId: string) => void
 }) {
   const { item, lexicon } = props
   const lex = lexicon.lex
+  const [describing, setDescribing] = useState(false)
+  const [ingredients, setIngredients] = useState('')
   const entry = item.refId ? (item.source === 'user' ? lex.userFoods.get(item.refId) : lex.dict.get(item.refId)) : undefined
   const g = itemGroupLabel(item, lex)
-  const kcal = itemKcalRounded(item, props.portion, lex)
   const countable = !!entry?.countable
   const qty = item.qty ?? 1
 
   let hint = ''
   if (item.needsClarification === 'ambiguous') hint = 'какой именно?'
-  else if (item.source === 'unknown') hint = 'нет в словаре — не учитывается'
+  else if (item.source === 'unknown') hint = 'нет в словаре'
+  else if (item.source === 'user' && !entry) hint = 'удалён из ваших продуктов'
   else if (countable) hint = `${fmt(qty)} шт.`
   else if (item.portionOverride) hint = PORTIONS.find((p) => p.value === item.portionOverride)!.label.toLowerCase() + ' порция'
 
@@ -264,11 +287,14 @@ function ItemRow(props: {
       <button type="button" className="item-row" aria-expanded={props.open} onClick={props.onToggle}>
         <span className="item-name">
           {item.label}
+          {item.source === 'user' && entry && <span className="own-mark" title="Ваш продукт"> · моё</span>}
           {hint && <span className={item.needsClarification ? 'hint warn' : 'hint'}> · {hint}</span>}
           {item.listLabels.map((l) => <span key={l} className="list-label">{l}</span>)}
         </span>
         {item.needsClarification === 'ambiguous' ? (
           <span className="pill pill-warn">Уточнить</span>
+        ) : item.source === 'unknown' ? (
+          <span className="pill pill-warn">Описать</span>
         ) : g.label ? (
           <span className="pill" style={g.group ? { background: `color-mix(in srgb, ${GROUP_COLOR[g.group]} 16%, #fff)` } : undefined}>{g.label}</span>
         ) : null}
@@ -276,16 +302,40 @@ function ItemRow(props: {
       {props.open && (
         <div className="item-editor">
           {item.needsClarification === 'ambiguous' && item.refId && (
-            <div className="chips">
-              {clarifyOptions(item.refId, lex).map((o) => (
-                <button key={o.id} type="button" className="chip" onClick={() => props.onChange({ refId: o.id, label: o.name, needsClarification: undefined })}>{o.name}</button>
-              ))}
-            </div>
+            <>
+              <div className="chips">
+                {clarifyOptions(item.refId, lex).map((o) => (
+                  <button key={o.id} type="button" className={o.source === 'user' ? 'chip chip-own' : 'chip'}
+                    onClick={() => props.onChange({ source: o.source, refId: o.id, label: o.name, needsClarification: undefined })}>{o.name}</button>
+                ))}
+              </div>
+              <div className="muted">Или перечислите, что в нём:</div>
+              <div className="row">
+                <input value={ingredients} onChange={(e) => setIngredients(e.target.value)} placeholder="огурцы, помидоры, масло" aria-label="Что в блюде" />
+                <button type="button" className="secondary" onClick={() => props.onReplace(ingredients)} disabled={!ingredients.trim()}>Готово</button>
+              </div>
+            </>
           )}
-          {item.source === 'unknown' && (
-            <div className="muted">Этого слова нет в словаре, поэтому оно пока не попадает в тарелку и калории. Описать свой продукт можно будет в разделе «Мои продукты и блюда».</div>
+          {item.source === 'unknown' && !describing && (
+            <>
+              <div className="muted">Этого слова нет в словаре, поэтому оно пока не попадает в тарелку и калории. Опишите его один раз — дальше оно будет распознаваться само.</div>
+              <button type="button" className="secondary" style={{ alignSelf: 'flex-start' }} onClick={() => setDescribing(true)}>Описать «{item.label}»</button>
+            </>
           )}
-          {!item.needsClarification && countable && (
+          {describing && (
+            <UserFoodForm
+              lex={lex}
+              initial={emptyInput(item.label)}
+              onSaved={(f) => { lexicon.putFood(f); setDescribing(false); props.onDescribed(f.id) }}
+              onCancel={() => setDescribing(false)}
+            />
+          )}
+          {!describing && item.source === 'dict' && !item.needsClarification && (
+            <button type="button" className="link-btn" style={{ alignSelf: 'flex-start' }} onClick={() => setDescribing(true)}>
+              Это другое — описать «{item.label}» своим
+            </button>
+          )}
+          {!describing && !item.needsClarification && countable && (
             <div className="row">
               <span className="muted" style={{ flex: 1 }}>Количество</span>
               <button type="button" className="step" aria-label="Меньше" onClick={() => props.onChange({ qty: Math.max(0.5, qty - (qty <= 1 ? 0.5 : 1)) })}>−</button>
@@ -293,7 +343,7 @@ function ItemRow(props: {
               <button type="button" className="step" aria-label="Больше" onClick={() => props.onChange({ qty: qty < 1 ? 1 : qty + 1 })}>+</button>
             </div>
           )}
-          {!item.needsClarification && !countable && (
+          {!describing && !item.needsClarification && !countable && (
             <Segmented
               label={`Порция: ${item.label}`}
               value={item.portionOverride ?? null}
@@ -301,10 +351,12 @@ function ItemRow(props: {
               onChange={(v) => props.onChange({ portionOverride: v === item.portionOverride ? undefined : v })}
             />
           )}
-          <div className="row">
-            {kcal != null && <span className="muted" style={{ flex: 1 }}>≈ {kcal} ккал</span>}
-            <button type="button" className="link-btn danger" style={{ marginLeft: 'auto' }} onClick={() => props.onChange(null)}>Убрать</button>
-          </div>
+          {!describing && (
+            <div className="row">
+              {item.source === 'user' && entry && <a className="link-btn" href={`#/my-foods?id=${entry.id}`}>Исправить «{entry.name}»</a>}
+              <button type="button" className="link-btn danger" style={{ marginLeft: 'auto' }} onClick={() => props.onChange(null)}>Убрать</button>
+            </div>
+          )}
         </div>
       )}
     </div>

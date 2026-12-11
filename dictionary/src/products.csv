@@ -170,7 +170,7 @@ semi_cutlet,куриные котлеты,котлета;котлеты;котл
 nuggets,наггетсы,,protein,173321,"Fast foods, chicken tenders",100,,0.15,processed;fried,0,l
 meatballs,фрикадельки,тефтельки,protein,174032,"Beef, ground, 85% lean meat / 15% fat, patty, cooked, broiled",100,,0.15,,0,l
 olive_oil,оливковое масло,,outside,171413,"Oil, olive, salad or cooking",10,,0,healthy_fat,1,h
-sunflower_oil,подсолнечное масло,растительное масло;масло растительное,outside,171025,"Oil, sunflower, linoleic, (approx. 65%)",10,,0,healthy_fat,0,h
+sunflower_oil,подсолнечное масло,растительное масло;масло растительное;масло,outside,171025,"Oil, sunflower, linoleic, (approx. 65%)",10,,0,healthy_fat,0,h
 flaxseed_oil,льняное масло,,outside,167702,"Oil, flaxseed, cold pressed",10,,0,healthy_fat,1,h
 butter,сливочное масло,масло сливочное,outside,173410,"Butter, salted",10,,0,,0,h
 mayo,майонез,,outside,171009,"Salad dressing, mayonnaise, regular",15,,0.02,,0,h

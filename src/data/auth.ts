@@ -25,6 +25,7 @@ export function useSession(): { session: Session | null; loading: boolean } {
 export function humanError(e: unknown): string {
   // Ошибки Supabase (PostgrestError) — не Error, но с полем message.
   const msg = e instanceof Error ? e.message : typeof e === 'object' && e && 'message' in e ? String((e as { message: unknown }).message) : String(e)
+  if (/user_foods_name/i.test(msg)) return 'Продукт или блюдо с таким названием у вас уже есть. Выберите другое название или исправьте существующее в «Мои продукты и блюда».'
   if (/meals_one_main_per_day|duplicate key/i.test(msg)) return 'Этот приём пищи за день уже записан. Откройте его из списка и допишите.'
   if (/invalid login credentials/i.test(msg)) return 'Неверный email или пароль.'
   if (/email not confirmed/i.test(msg)) return 'Почта не подтверждена. Подтвердите её в панели Supabase.'

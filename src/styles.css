@@ -107,7 +107,7 @@ button:disabled { opacity: 0.6; cursor: default; }
 .fab { position: fixed; bottom: 84px; right: max(20px, calc(50vw - 220px)); width: 60px; height: 60px; border-radius: 30px; background: var(--accent); display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 16px rgba(31, 74, 54, 0.25); }
 
 /* ── Ввод приёма пищи (задача 4.2) ── */
-.entry textarea { flex: 1; min-width: 0; font: inherit; font-size: 15px; line-height: 1.4; border: 1px solid #d9d5ca; border-radius: 10px; padding: 10px; resize: vertical; background: #fbfaf7; color: var(--ink); }
+textarea { flex: 1; min-width: 0; font: inherit; font-size: 16px; line-height: 1.4; border: 1px solid #d9d5ca; border-radius: 10px; padding: 10px; resize: vertical; background: #fbfaf7; color: var(--ink); }
 .items { padding: 4px 16px; }
 .item { border-bottom: 1px solid var(--line); }
 .item:last-child { border-bottom: 0; }
@@ -127,3 +127,8 @@ button:disabled { opacity: 0.6; cursor: default; }
 .sticky-action { position: sticky; bottom: 76px; padding-top: 4px; }
 .sticky-action .primary { width: 100%; }
 .primary:disabled { opacity: 0.5; }
+
+/* ── Личные продукты (задача 4.3) ── */
+.chip-own { border-color: var(--accent); color: var(--accent); }
+.own-mark { font-size: 12px; color: var(--accent); }
+a.link-btn { display: inline-flex; align-items: center; text-decoration: none; padding: 0; }

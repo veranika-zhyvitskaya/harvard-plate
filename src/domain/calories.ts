@@ -1,7 +1,12 @@
 // Калории позиций, приёмов пищи, напитков и дня (FR-41, FR-37; БП-3, БП-4, БП-8; tech-spec 7.2).
 
 import { MEASURE_ML, PORTION_MULT } from './types'
-import type { CompositionPart, DrinkEntry, Lexicon, Meal, ParsedItem, Portion } from './types'
+import type { CompositionPart, DrinkEntry, Group, Lexicon, Meal, ParsedItem, Portion } from './types'
+
+/** Оценка для личного продукта без калорийности и без состава: типичная порция группы, ккал ⚠️ без источника. */
+export const GROUP_TYPICAL_KCAL: Record<Group, number> = {
+  vegetables: 40, fruits: 80, whole_grains: 170, protein: 200, outside: 250,
+}
 
 export interface Kcal {
   kcal: number
@@ -33,7 +38,7 @@ export function itemKcal(item: ParsedItem, mealPortion: Portion, lex: Lexicon): 
   if (u.kcal_portion != null) {
     return { kcal: u.countable ? u.kcal_portion * qty : u.kcal_portion * mult * qty, lessAccurate: false }
   }
-  const est = compositionKcal(u.composition ?? [], lex)
+  const est = u.composition?.length ? compositionKcal(u.composition, lex) : GROUP_TYPICAL_KCAL[u.group ?? 'outside'] * (u.countable ? 0.4 : 1)
   return { kcal: (u.countable ? est * qty : est * mult * qty), lessAccurate: true }
 }
 

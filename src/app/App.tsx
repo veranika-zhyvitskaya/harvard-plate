@@ -8,6 +8,7 @@ import { OnboardingScreen } from '../screens/Onboarding'
 import { ListsScreen } from '../screens/Lists'
 import { AboutScreen } from '../screens/About'
 import { MealEntryScreen } from '../screens/MealEntry'
+import { MyFoodsScreen } from '../screens/MyFoods'
 import { useLexicon } from '../data/useLexicon'
 import { isConfigured } from '../data/supabase'
 import { humanError, useSession } from '../data/auth'
@@ -64,13 +65,7 @@ export function App() {
   else if (route.startsWith('/profile')) screen = <ProfileScreen profile={profile} onSaved={(p) => { setProfile(p); try { localStorage.setItem(`hp:profile:${session.user.id}`, JSON.stringify(p)) } catch { /* нет хранилища */ } }} />
   else if (route.startsWith('/lists')) screen = <ListsScreen />
   else if (route.startsWith('/about')) screen = <AboutScreen />
-  else if (route.startsWith('/my-foods'))
-    screen = (
-      <main className="screen">
-        <div className="row"><a href="#/profile" aria-label="Назад" className="back">‹</a><h1>Мои продукты и блюда</h1></div>
-        <section className="card muted">Появится в задаче 4.3.</section>
-      </main>
-    )
+  else if (path === '/my-foods') screen = <MyFoodsScreen lexicon={lexicon} id={params.get('id') ?? undefined} isNew={params.has('new')} />
   else if (path === '/meal')
     screen = <MealEntryScreen key={route} lexicon={lexicon} date={params.get('date') ?? undefined} type={params.get('type') ?? undefined} id={params.get('id') ?? undefined} />
   else screen = <TodayScreen key={route} profile={profile} lexicon={lexicon} date={params.get('date') ?? undefined} />

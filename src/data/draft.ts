@@ -38,3 +38,20 @@ export function clearDraft(key: string) {
     /* нет хранилища */
   }
 }
+
+const TYPE_LABEL: Record<string, string> = { breakfast: 'завтрак', lunch: 'обед', dinner: 'ужин', snack: 'перекус' }
+
+/** Несохранённые черновики для предупреждения при выходе: «обед 11.12». */
+export function pendingDrafts(): string[] {
+  try {
+    return Object.keys(localStorage)
+      .filter((k) => k.startsWith(PREFIX))
+      .map((k) => {
+        const [date, key] = k.slice(PREFIX.length).split(':')
+        const [, m, d] = date.split('-')
+        return `${TYPE_LABEL[key] ?? 'приём пищи'} ${d}.${m}`
+      })
+  } catch {
+    return []
+  }
+}

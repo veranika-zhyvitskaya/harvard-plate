@@ -10,15 +10,24 @@ export const emptyAmounts = (): GroupAmounts => ({
   vegetables: 0, fruits: 0, whole_grains: 0, protein: 0, outside: 0,
 })
 
-/** Доля тарелки по умолчанию для личного продукта без состава (≈ ¼ тарелки) ⚠️. */
+/** Доля тарелки по умолчанию для личного продукта или блюда (≈ ¼ тарелки) ⚠️. */
 const USER_PRODUCT_SHARE = 0.25
+/** Доля тарелки за 1 шт. личного штучного продукта (котлета, сырник) ⚠️. */
+const USER_PIECE_SHARE = 0.1
 
 function addComposition(acc: GroupAmounts, parts: CompositionPart[], amount: number, lex: Lexicon, depth = 0) {
-  for (const p of parts) {
+  // Масло, соусы, сахар (plate_share = 0) места на тарелке не занимают: их доля делится между остальными.
+  const counted = parts.filter((p) => {
     const e = lex.dict.get(p.id)
-    if (!e) continue
-    if (e.composition && depth < 3) addComposition(acc, e.composition, amount * p.share, lex, depth + 1)
-    else if (e.group) acc[e.group] += amount * p.share
+    return e && (e.composition || (e.plate_share ?? 0) > 0)
+  })
+  const total = counted.reduce((s, p) => s + p.share, 0)
+  if (total <= 0) return
+  for (const p of counted) {
+    const e = lex.dict.get(p.id)!
+    const share = p.share / total
+    if (e.composition && depth < 3) addComposition(acc, e.composition, amount * share, lex, depth + 1)
+    else if (e.group) acc[e.group] += amount * share
   }
 }
 
@@ -42,7 +51,7 @@ export function itemAmounts(item: ParsedItem, mealPortion: Portion, lex: Lexicon
 
   const u = lex.userFoods.get(item.refId)
   if (!u) return acc
-  const amount = USER_PRODUCT_SHARE * mult * (item.qty ?? 1)
+  const amount = u.countable ? USER_PIECE_SHARE * (item.qty ?? 1) : USER_PRODUCT_SHARE * mult * (item.qty ?? 1)
   if (item.groupOverride) acc[item.groupOverride] += amount
   else if (u.composition?.length) addComposition(acc, u.composition, amount, lex)
   else acc[u.group ?? 'outside'] += amount
