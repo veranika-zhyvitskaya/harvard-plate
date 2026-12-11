@@ -17,8 +17,12 @@ const ENDINGS = [
   'ы', 'и', 'а', 'я', 'о', 'е', 'у', 'ю', 'ь', 'й',
 ]
 
+/** Несклоняемые слова, которые упрощённый стеммер портит («салями» → «сал» = «сало»). */
+const NO_STEM = new Set(['салями', 'киви', 'кофе', 'какао', 'кешью', 'авокадо', 'манго', 'смузи', 'суши', 'харчо', 'рагу', 'эдамаме', 'тофу', 'киноа', 'песто', 'хачапури', 'поке', 'латте'])
+
 /** Отрезает самое длинное подходящее окончание, если остаётся ≥ 3 букв. */
 export function stem(word: string): string {
+  if (NO_STEM.has(word)) return word
   for (const end of ENDINGS) {
     if (word.length - end.length >= 3 && word.endsWith(end)) return word.slice(0, -end.length)
   }

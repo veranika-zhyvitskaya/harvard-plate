@@ -1,0 +1,8040 @@
+[
+  {
+    "id": "cucumber",
+    "name": "огурец",
+    "synonyms": [
+      "огурцы",
+      "огурца",
+      "огурчик",
+      "огурчики",
+      "свежий огурец"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.08,
+    "portion_g": 120,
+    "kcal_100g": 15,
+    "kcal_portion": 18,
+    "countable": true,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168409"
+  },
+  {
+    "id": "tomato",
+    "name": "помидор",
+    "synonyms": [
+      "помидоры",
+      "помидора",
+      "томат",
+      "томаты"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.07,
+    "portion_g": 100,
+    "kcal_100g": 18,
+    "kcal_portion": 18,
+    "countable": true,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170457"
+  },
+  {
+    "id": "cherry_tomato",
+    "name": "помидоры черри",
+    "synonyms": [
+      "черри",
+      "томаты черри"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.12,
+    "portion_g": 100,
+    "kcal_100g": 18,
+    "kcal_portion": 18,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170457"
+  },
+  {
+    "id": "bell_pepper",
+    "name": "болгарский перец",
+    "synonyms": [
+      "перец",
+      "сладкий перец",
+      "перцы"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.1,
+    "portion_g": 150,
+    "kcal_100g": 26,
+    "kcal_portion": 39,
+    "countable": true,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170108"
+  },
+  {
+    "id": "baked_pepper",
+    "name": "запечённый перец",
+    "synonyms": [
+      "печёный перец",
+      "перец гриль"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.2,
+    "portion_g": 150,
+    "kcal_100g": 28,
+    "kcal_portion": 42,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170110"
+  },
+  {
+    "id": "carrot",
+    "name": "морковь",
+    "synonyms": [
+      "морковка",
+      "морковки",
+      "моркови"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.07,
+    "portion_g": 80,
+    "kcal_100g": 41,
+    "kcal_portion": 33,
+    "countable": true,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170393"
+  },
+  {
+    "id": "carrot_boiled",
+    "name": "варёная морковь",
+    "synonyms": [
+      "тушёная морковь"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.12,
+    "portion_g": 100,
+    "kcal_100g": 35,
+    "kcal_portion": 35,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170394"
+  },
+  {
+    "id": "cabbage",
+    "name": "капуста",
+    "synonyms": [
+      "белокочанная капуста",
+      "свежая капуста"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.25,
+    "portion_g": 150,
+    "kcal_100g": 25,
+    "kcal_portion": 38,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169975"
+  },
+  {
+    "id": "cabbage_stewed",
+    "name": "тушёная капуста",
+    "synonyms": [
+      "капуста тушёная"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.25,
+    "portion_g": 200,
+    "kcal_100g": 23,
+    "kcal_portion": 46,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169976"
+  },
+  {
+    "id": "sauerkraut",
+    "name": "квашеная капуста",
+    "synonyms": [
+      "кислая капуста"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.15,
+    "portion_g": 100,
+    "kcal_100g": 19,
+    "kcal_portion": 19,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169279"
+  },
+  {
+    "id": "chinese_cabbage",
+    "name": "пекинская капуста",
+    "synonyms": [
+      "пекинка"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.2,
+    "portion_g": 100,
+    "kcal_100g": 16,
+    "kcal_portion": 16,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169979"
+  },
+  {
+    "id": "broccoli",
+    "name": "брокколи",
+    "synonyms": [],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.25,
+    "portion_g": 150,
+    "kcal_100g": 35,
+    "kcal_portion": 53,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169967"
+  },
+  {
+    "id": "cauliflower",
+    "name": "цветная капуста",
+    "synonyms": [],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.25,
+    "portion_g": 150,
+    "kcal_100g": 23,
+    "kcal_portion": 35,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170397"
+  },
+  {
+    "id": "brussels",
+    "name": "брюссельская капуста",
+    "synonyms": [],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.25,
+    "portion_g": 150,
+    "kcal_100g": 36,
+    "kcal_portion": 54,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169971"
+  },
+  {
+    "id": "zucchini",
+    "name": "кабачок",
+    "synonyms": [
+      "кабачки",
+      "цукини"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.25,
+    "portion_g": 180,
+    "kcal_100g": 15,
+    "kcal_portion": 27,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169292"
+  },
+  {
+    "id": "eggplant",
+    "name": "баклажан",
+    "synonyms": [
+      "баклажаны"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.25,
+    "portion_g": 150,
+    "kcal_100g": 35,
+    "kcal_portion": 53,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169229"
+  },
+  {
+    "id": "pumpkin",
+    "name": "тыква",
+    "synonyms": [
+      "запечённая тыква"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.25,
+    "portion_g": 200,
+    "kcal_100g": 20,
+    "kcal_portion": 40,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168449"
+  },
+  {
+    "id": "beet",
+    "name": "свёкла",
+    "synonyms": [
+      "свекла",
+      "варёная свёкла",
+      "запечённая свёкла",
+      "печёная свёкла",
+      "свеклы"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.25,
+    "portion_g": 150,
+    "kcal_100g": 44,
+    "kcal_portion": 66,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169146"
+  },
+  {
+    "id": "spinach",
+    "name": "шпинат",
+    "synonyms": [],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.15,
+    "portion_g": 60,
+    "kcal_100g": 23,
+    "kcal_portion": 14,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168462"
+  },
+  {
+    "id": "arugula",
+    "name": "руккола",
+    "synonyms": [
+      "рукола"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.1,
+    "portion_g": 30,
+    "kcal_100g": 25,
+    "kcal_portion": 8,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169387"
+  },
+  {
+    "id": "lettuce",
+    "name": "листовой салат",
+    "synonyms": [
+      "листья салата",
+      "салат латук",
+      "латук",
+      "зелёный салат"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.1,
+    "portion_g": 50,
+    "kcal_100g": 15,
+    "kcal_portion": 8,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169249"
+  },
+  {
+    "id": "iceberg",
+    "name": "айсберг",
+    "synonyms": [
+      "салат айсберг"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.1,
+    "portion_g": 60,
+    "kcal_100g": 14,
+    "kcal_portion": 8,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169248"
+  },
+  {
+    "id": "onion",
+    "name": "лук",
+    "synonyms": [
+      "репчатый лук",
+      "луковица"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.03,
+    "portion_g": 50,
+    "kcal_100g": 40,
+    "kcal_portion": 20,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170000"
+  },
+  {
+    "id": "green_onion",
+    "name": "зелёный лук",
+    "synonyms": [
+      "лук зелёный"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.02,
+    "portion_g": 15,
+    "kcal_100g": 32,
+    "kcal_portion": 5,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170005"
+  },
+  {
+    "id": "garlic",
+    "name": "чеснок",
+    "synonyms": [],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0,
+    "portion_g": 5,
+    "kcal_100g": 149,
+    "kcal_portion": 7,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169230"
+  },
+  {
+    "id": "dill",
+    "name": "укроп",
+    "synonyms": [
+      "зелень",
+      "петрушка"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.02,
+    "portion_g": 10,
+    "kcal_100g": 43,
+    "kcal_portion": 4,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 172233"
+  },
+  {
+    "id": "radish",
+    "name": "редис",
+    "synonyms": [
+      "редиска"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.06,
+    "portion_g": 60,
+    "kcal_100g": 16,
+    "kcal_portion": 10,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169276"
+  },
+  {
+    "id": "celery",
+    "name": "сельдерей",
+    "synonyms": [],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.06,
+    "portion_g": 50,
+    "kcal_100g": 14,
+    "kcal_portion": 7,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169988"
+  },
+  {
+    "id": "green_beans",
+    "name": "стручковая фасоль",
+    "synonyms": [
+      "зелёная фасоль"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.2,
+    "portion_g": 125,
+    "kcal_100g": 35,
+    "kcal_portion": 44,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169141"
+  },
+  {
+    "id": "peas",
+    "name": "зелёный горошек",
+    "synonyms": [
+      "горошек"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.1,
+    "portion_g": 80,
+    "kcal_100g": 84,
+    "kcal_portion": 67,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170420"
+  },
+  {
+    "id": "corn",
+    "name": "кукуруза",
+    "synonyms": [
+      "кукурузы"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.12,
+    "portion_g": 100,
+    "kcal_100g": 96,
+    "kcal_portion": 96,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169999"
+  },
+  {
+    "id": "mushrooms",
+    "name": "грибы",
+    "synonyms": [
+      "шампиньоны"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.15,
+    "portion_g": 100,
+    "kcal_100g": 28,
+    "kcal_portion": 28,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169252"
+  },
+  {
+    "id": "asparagus",
+    "name": "спаржа",
+    "synonyms": [],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.15,
+    "portion_g": 100,
+    "kcal_100g": 22,
+    "kcal_portion": 22,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168390"
+  },
+  {
+    "id": "olives",
+    "name": "оливки",
+    "synonyms": [
+      "маслины"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.03,
+    "portion_g": 30,
+    "kcal_100g": 116,
+    "kcal_portion": 35,
+    "flags": [
+      "healthy_fat"
+    ],
+    "recommendable": true,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169094"
+  },
+  {
+    "id": "pickles",
+    "name": "солёные огурцы",
+    "synonyms": [
+      "маринованные огурцы",
+      "солёный огурец"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.05,
+    "portion_g": 60,
+    "kcal_100g": 12,
+    "kcal_portion": 7,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168558"
+  },
+  {
+    "id": "avocado",
+    "name": "авокадо",
+    "synonyms": [],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.08,
+    "portion_g": 70,
+    "kcal_100g": 160,
+    "kcal_portion": 112,
+    "flags": [
+      "healthy_fat"
+    ],
+    "recommendable": true,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171705"
+  },
+  {
+    "id": "mixed_veg",
+    "name": "овощная смесь",
+    "synonyms": [
+      "замороженные овощи",
+      "овощи",
+      "овощной микс"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.25,
+    "portion_g": 150,
+    "kcal_100g": 65,
+    "kcal_portion": 98,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170472"
+  },
+  {
+    "id": "leek",
+    "name": "лук-порей",
+    "synonyms": [
+      "порей"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.05,
+    "portion_g": 50,
+    "kcal_100g": 31,
+    "kcal_portion": 16,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168426"
+  },
+  {
+    "id": "apple",
+    "name": "яблоко",
+    "synonyms": [
+      "яблоки",
+      "яблока",
+      "яблочко"
+    ],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.15,
+    "portion_g": 150,
+    "kcal_100g": 52,
+    "kcal_portion": 78,
+    "countable": true,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171688"
+  },
+  {
+    "id": "pear",
+    "name": "груша",
+    "synonyms": [
+      "груши"
+    ],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.15,
+    "portion_g": 170,
+    "kcal_100g": 57,
+    "kcal_portion": 97,
+    "countable": true,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169118"
+  },
+  {
+    "id": "banana",
+    "name": "банан",
+    "synonyms": [
+      "бананы",
+      "банана"
+    ],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.12,
+    "portion_g": 120,
+    "kcal_100g": 89,
+    "kcal_portion": 107,
+    "countable": true,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 173944"
+  },
+  {
+    "id": "orange",
+    "name": "апельсин",
+    "synonyms": [
+      "апельсины",
+      "апельсина"
+    ],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.15,
+    "portion_g": 150,
+    "kcal_100g": 47,
+    "kcal_portion": 71,
+    "countable": true,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169097"
+  },
+  {
+    "id": "tangerine",
+    "name": "мандарин",
+    "synonyms": [
+      "мандарины",
+      "мандарина"
+    ],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.07,
+    "portion_g": 70,
+    "kcal_100g": 53,
+    "kcal_portion": 37,
+    "countable": true,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169105"
+  },
+  {
+    "id": "grapefruit",
+    "name": "грейпфрут",
+    "synonyms": [],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.15,
+    "portion_g": 150,
+    "kcal_100g": 42,
+    "kcal_portion": 63,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174673"
+  },
+  {
+    "id": "kiwi",
+    "name": "киви",
+    "synonyms": [],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.06,
+    "portion_g": 75,
+    "kcal_100g": 61,
+    "kcal_portion": 46,
+    "countable": true,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168153"
+  },
+  {
+    "id": "grapes",
+    "name": "виноград",
+    "synonyms": [],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.12,
+    "portion_g": 100,
+    "kcal_100g": 69,
+    "kcal_portion": 69,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174683"
+  },
+  {
+    "id": "strawberry",
+    "name": "клубника",
+    "synonyms": [
+      "клубники",
+      "земляника"
+    ],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.15,
+    "portion_g": 150,
+    "kcal_100g": 32,
+    "kcal_portion": 48,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 167762"
+  },
+  {
+    "id": "raspberry",
+    "name": "малина",
+    "synonyms": [
+      "малины"
+    ],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.12,
+    "portion_g": 100,
+    "kcal_100g": 52,
+    "kcal_portion": 52,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 167755"
+  },
+  {
+    "id": "blueberry",
+    "name": "черника",
+    "synonyms": [
+      "голубика",
+      "черники"
+    ],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.12,
+    "portion_g": 100,
+    "kcal_100g": 57,
+    "kcal_portion": 57,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171711"
+  },
+  {
+    "id": "berries",
+    "name": "ягоды",
+    "synonyms": [
+      "замороженные ягоды",
+      "ягод"
+    ],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.12,
+    "portion_g": 100,
+    "kcal_100g": 57,
+    "kcal_portion": 57,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171711"
+  },
+  {
+    "id": "cherry",
+    "name": "вишня",
+    "synonyms": [
+      "вишни",
+      "черешня"
+    ],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.12,
+    "portion_g": 100,
+    "kcal_100g": 63,
+    "kcal_portion": 63,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171719"
+  },
+  {
+    "id": "peach",
+    "name": "персик",
+    "synonyms": [
+      "персики",
+      "нектарин"
+    ],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.15,
+    "portion_g": 150,
+    "kcal_100g": 39,
+    "kcal_portion": 59,
+    "countable": true,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169928"
+  },
+  {
+    "id": "apricot",
+    "name": "абрикос",
+    "synonyms": [
+      "абрикосы"
+    ],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.04,
+    "portion_g": 35,
+    "kcal_100g": 48,
+    "kcal_portion": 17,
+    "countable": true,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171697"
+  },
+  {
+    "id": "plum",
+    "name": "слива",
+    "synonyms": [
+      "сливы"
+    ],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.06,
+    "portion_g": 60,
+    "kcal_100g": 46,
+    "kcal_portion": 28,
+    "countable": true,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169949"
+  },
+  {
+    "id": "pineapple",
+    "name": "ананас",
+    "synonyms": [],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.15,
+    "portion_g": 150,
+    "kcal_100g": 50,
+    "kcal_portion": 75,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169124"
+  },
+  {
+    "id": "mango",
+    "name": "манго",
+    "synonyms": [],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.15,
+    "portion_g": 150,
+    "kcal_100g": 60,
+    "kcal_portion": 90,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169910"
+  },
+  {
+    "id": "watermelon",
+    "name": "арбуз",
+    "synonyms": [],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.25,
+    "portion_g": 300,
+    "kcal_100g": 30,
+    "kcal_portion": 90,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 167765"
+  },
+  {
+    "id": "melon",
+    "name": "дыня",
+    "synonyms": [],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.2,
+    "portion_g": 200,
+    "kcal_100g": 34,
+    "kcal_portion": 68,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169092"
+  },
+  {
+    "id": "pomegranate",
+    "name": "гранат",
+    "synonyms": [
+      "гранаты"
+    ],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.1,
+    "portion_g": 100,
+    "kcal_100g": 83,
+    "kcal_portion": 83,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169134"
+  },
+  {
+    "id": "persimmon",
+    "name": "хурма",
+    "synonyms": [],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.15,
+    "portion_g": 170,
+    "kcal_100g": 70,
+    "kcal_portion": 119,
+    "countable": true,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169941"
+  },
+  {
+    "id": "lemon",
+    "name": "лимон",
+    "synonyms": [],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0,
+    "portion_g": 20,
+    "kcal_100g": 29,
+    "kcal_portion": 6,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 167746"
+  },
+  {
+    "id": "raisins",
+    "name": "изюм",
+    "synonyms": [],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.03,
+    "portion_g": 30,
+    "kcal_100g": 299,
+    "kcal_portion": 90,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168165"
+  },
+  {
+    "id": "dried_apricots",
+    "name": "курага",
+    "synonyms": [],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.03,
+    "portion_g": 30,
+    "kcal_100g": 241,
+    "kcal_portion": 72,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 173941"
+  },
+  {
+    "id": "dates",
+    "name": "финики",
+    "synonyms": [
+      "финик"
+    ],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.02,
+    "portion_g": 8,
+    "kcal_100g": 282,
+    "kcal_portion": 23,
+    "countable": true,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171726"
+  },
+  {
+    "id": "prunes",
+    "name": "чернослив",
+    "synonyms": [],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.03,
+    "portion_g": 30,
+    "kcal_100g": 240,
+    "kcal_portion": 72,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168162"
+  },
+  {
+    "id": "fruit_puree",
+    "name": "фруктовое пюре",
+    "synonyms": [
+      "пюре фруктовое"
+    ],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.1,
+    "portion_g": 100,
+    "kcal_100g": 42,
+    "kcal_portion": 42,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171695"
+  },
+  {
+    "id": "buckwheat",
+    "name": "гречка",
+    "synonyms": [
+      "гречневая каша",
+      "греча",
+      "гречки",
+      "гречку"
+    ],
+    "kind": "product",
+    "group": "whole_grains",
+    "plate_share": 0.25,
+    "portion_g": 180,
+    "kcal_100g": 92,
+    "kcal_portion": 166,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170686"
+  },
+  {
+    "id": "oatmeal",
+    "name": "овсянка",
+    "synonyms": [
+      "овсяная каша",
+      "каша овсяная",
+      "геркулес"
+    ],
+    "kind": "product",
+    "group": "whole_grains",
+    "plate_share": 0.25,
+    "portion_g": 250,
+    "kcal_100g": 71,
+    "kcal_portion": 178,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 173905"
+  },
+  {
+    "id": "oat_flakes",
+    "name": "овсяные хлопья",
+    "synonyms": [
+      "хлопья овсяные",
+      "овсяная мука",
+      "овсяной муки"
+    ],
+    "kind": "product",
+    "group": "whole_grains",
+    "plate_share": 0.08,
+    "portion_g": 40,
+    "kcal_100g": 389,
+    "kcal_portion": 156,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169705"
+  },
+  {
+    "id": "brown_rice",
+    "name": "бурый рис",
+    "synonyms": [
+      "коричневый рис",
+      "нешлифованный рис"
+    ],
+    "kind": "product",
+    "group": "whole_grains",
+    "plate_share": 0.25,
+    "portion_g": 180,
+    "kcal_100g": 123,
+    "kcal_portion": 221,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169704"
+  },
+  {
+    "id": "quinoa",
+    "name": "киноа",
+    "synonyms": [],
+    "kind": "product",
+    "group": "whole_grains",
+    "plate_share": 0.25,
+    "portion_g": 180,
+    "kcal_100g": 120,
+    "kcal_portion": 216,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168917"
+  },
+  {
+    "id": "bulgur",
+    "name": "булгур",
+    "synonyms": [],
+    "kind": "product",
+    "group": "whole_grains",
+    "plate_share": 0.25,
+    "portion_g": 180,
+    "kcal_100g": 83,
+    "kcal_portion": 149,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170287"
+  },
+  {
+    "id": "barley",
+    "name": "перловка",
+    "synonyms": [
+      "перловая каша"
+    ],
+    "kind": "product",
+    "group": "whole_grains",
+    "plate_share": 0.25,
+    "portion_g": 180,
+    "kcal_100g": 123,
+    "kcal_portion": 221,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170285"
+  },
+  {
+    "id": "millet",
+    "name": "пшено",
+    "synonyms": [
+      "пшённая каша",
+      "пшенная каша"
+    ],
+    "kind": "product",
+    "group": "whole_grains",
+    "plate_share": 0.25,
+    "portion_g": 180,
+    "kcal_100g": 119,
+    "kcal_portion": 214,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168871"
+  },
+  {
+    "id": "wholewheat_pasta",
+    "name": "цельнозерновые макароны",
+    "synonyms": [
+      "цельнозерновая паста"
+    ],
+    "kind": "product",
+    "group": "whole_grains",
+    "plate_share": 0.25,
+    "portion_g": 180,
+    "kcal_100g": 149,
+    "kcal_portion": 268,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168910"
+  },
+  {
+    "id": "bread",
+    "name": "хлеб",
+    "synonyms": [
+      "цельнозерновой хлеб",
+      "хлеба",
+      "хлебушек",
+      "кусок хлеба"
+    ],
+    "kind": "product",
+    "group": "whole_grains",
+    "plate_share": 0.05,
+    "portion_g": 30,
+    "kcal_100g": 252,
+    "kcal_portion": 76,
+    "countable": true,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 172688"
+  },
+  {
+    "id": "rye_bread",
+    "name": "ржаной хлеб",
+    "synonyms": [
+      "чёрный хлеб",
+      "бородинский хлеб"
+    ],
+    "kind": "product",
+    "group": "whole_grains",
+    "plate_share": 0.05,
+    "portion_g": 30,
+    "kcal_100g": 259,
+    "kcal_portion": 78,
+    "countable": true,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 172684"
+  },
+  {
+    "id": "crispbread",
+    "name": "хлебцы",
+    "synonyms": [
+      "хлебец",
+      "цельнозерновые хлебцы"
+    ],
+    "kind": "product",
+    "group": "whole_grains",
+    "plate_share": 0.02,
+    "portion_g": 10,
+    "kcal_100g": 427,
+    "kcal_portion": 43,
+    "countable": true,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 172749"
+  },
+  {
+    "id": "muesli",
+    "name": "мюсли",
+    "synonyms": [],
+    "kind": "product",
+    "group": "whole_grains",
+    "plate_share": 0.08,
+    "portion_g": 50,
+    "kcal_100g": 389,
+    "kcal_portion": 195,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169705"
+  },
+  {
+    "id": "granola",
+    "name": "гранола",
+    "synonyms": [],
+    "kind": "product",
+    "group": "whole_grains",
+    "plate_share": 0.08,
+    "portion_g": 50,
+    "kcal_100g": 489,
+    "kcal_portion": 245,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171646"
+  },
+  {
+    "id": "popcorn",
+    "name": "попкорн",
+    "synonyms": [],
+    "kind": "product",
+    "group": "whole_grains",
+    "plate_share": 0.08,
+    "portion_g": 25,
+    "kcal_100g": 387,
+    "kcal_portion": 97,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 167959"
+  },
+  {
+    "id": "wholewheat_lavash",
+    "name": "цельнозерновой лаваш",
+    "synonyms": [
+      "цельнозерновая лепёшка"
+    ],
+    "kind": "product",
+    "group": "whole_grains",
+    "plate_share": 0.1,
+    "portion_g": 60,
+    "kcal_100g": 262,
+    "kcal_portion": 157,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174916"
+  },
+  {
+    "id": "wild_rice",
+    "name": "дикий рис",
+    "synonyms": [],
+    "kind": "product",
+    "group": "whole_grains",
+    "plate_share": 0.25,
+    "portion_g": 180,
+    "kcal_100g": 101,
+    "kcal_portion": 182,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168897"
+  },
+  {
+    "id": "white_rice",
+    "name": "рис",
+    "synonyms": [
+      "белый рис",
+      "рисом",
+      "риса"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.25,
+    "portion_g": 180,
+    "kcal_100g": 130,
+    "kcal_portion": 234,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168878"
+  },
+  {
+    "id": "pasta",
+    "name": "макароны",
+    "synonyms": [
+      "паста",
+      "спагетти",
+      "макарошки"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.25,
+    "portion_g": 180,
+    "kcal_100g": 158,
+    "kcal_portion": 284,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169737"
+  },
+  {
+    "id": "white_bread",
+    "name": "белый хлеб",
+    "synonyms": [
+      "батон",
+      "булка",
+      "батона"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.05,
+    "portion_g": 30,
+    "kcal_100g": 266,
+    "kcal_portion": 80,
+    "countable": true,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174924"
+  },
+  {
+    "id": "lavash",
+    "name": "лаваш",
+    "synonyms": [
+      "лепёшка",
+      "пита"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.1,
+    "portion_g": 60,
+    "kcal_100g": 275,
+    "kcal_portion": 165,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174915"
+  },
+  {
+    "id": "semolina",
+    "name": "манка",
+    "synonyms": [
+      "манная каша"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.25,
+    "portion_g": 250,
+    "kcal_100g": 55,
+    "kcal_portion": 138,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171659"
+  },
+  {
+    "id": "couscous",
+    "name": "кускус",
+    "synonyms": [],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.25,
+    "portion_g": 180,
+    "kcal_100g": 112,
+    "kcal_portion": 202,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169700"
+  },
+  {
+    "id": "flour",
+    "name": "мука",
+    "synonyms": [
+      "пшеничная мука"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.03,
+    "portion_g": 30,
+    "kcal_100g": 364,
+    "kcal_portion": 109,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168894"
+  },
+  {
+    "id": "potato",
+    "name": "картофель",
+    "synonyms": [
+      "картошка",
+      "варёный картофель",
+      "варёная картошка",
+      "картофеля"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.25,
+    "portion_g": 200,
+    "kcal_100g": 86,
+    "kcal_portion": 172,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170440"
+  },
+  {
+    "id": "mashed_potato",
+    "name": "пюре",
+    "synonyms": [
+      "картофельное пюре",
+      "пюрешка"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.25,
+    "portion_g": 200,
+    "kcal_100g": 113,
+    "kcal_portion": 226,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168555"
+  },
+  {
+    "id": "baked_potato",
+    "name": "запечённый картофель",
+    "synonyms": [
+      "печёная картошка",
+      "картошка в духовке"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.25,
+    "portion_g": 200,
+    "kcal_100g": 93,
+    "kcal_portion": 186,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170093"
+  },
+  {
+    "id": "fried_potato",
+    "name": "жареная картошка",
+    "synonyms": [
+      "жареный картофель"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.25,
+    "portion_g": 150,
+    "kcal_100g": 168,
+    "kcal_portion": 252,
+    "flags": [
+      "fried"
+    ],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170118"
+  },
+  {
+    "id": "fries",
+    "name": "картофель фри",
+    "synonyms": [
+      "фри"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.2,
+    "portion_g": 120,
+    "kcal_100g": 312,
+    "kcal_portion": 374,
+    "flags": [
+      "fried"
+    ],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170698"
+  },
+  {
+    "id": "pancake",
+    "name": "блин",
+    "synonyms": [
+      "блины",
+      "блинчик",
+      "блинчики"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.06,
+    "portion_g": 40,
+    "kcal_100g": 227,
+    "kcal_portion": 91,
+    "countable": true,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 175009"
+  },
+  {
+    "id": "cookie",
+    "name": "печенье",
+    "synonyms": [
+      "печеньки",
+      "печенька"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.01,
+    "portion_g": 10,
+    "kcal_100g": 467,
+    "kcal_portion": 47,
+    "countable": true,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174950"
+  },
+  {
+    "id": "chocolate",
+    "name": "шоколад",
+    "synonyms": [
+      "молочный шоколад"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.02,
+    "portion_g": 25,
+    "kcal_100g": 535,
+    "kcal_portion": 134,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 167587"
+  },
+  {
+    "id": "dark_chocolate",
+    "name": "горький шоколад",
+    "synonyms": [
+      "тёмный шоколад"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.02,
+    "portion_g": 20,
+    "kcal_100g": 598,
+    "kcal_portion": 120,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170273"
+  },
+  {
+    "id": "candy",
+    "name": "конфета",
+    "synonyms": [
+      "конфеты",
+      "конфетка"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.01,
+    "portion_g": 10,
+    "kcal_100g": 519,
+    "kcal_portion": 52,
+    "countable": true,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168001"
+  },
+  {
+    "id": "cake",
+    "name": "торт",
+    "synonyms": [
+      "кусок торта",
+      "пирожное"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.1,
+    "portion_g": 100,
+    "kcal_100g": 389,
+    "kcal_portion": 389,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174934"
+  },
+  {
+    "id": "ice_cream",
+    "name": "мороженое",
+    "synonyms": [],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.08,
+    "portion_g": 80,
+    "kcal_100g": 207,
+    "kcal_portion": 166,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 167575"
+  },
+  {
+    "id": "sugar",
+    "name": "сахар",
+    "synonyms": [],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0,
+    "portion_g": 5,
+    "kcal_100g": 387,
+    "kcal_portion": 19,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169655"
+  },
+  {
+    "id": "honey",
+    "name": "мёд",
+    "synonyms": [
+      "мед"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0,
+    "portion_g": 10,
+    "kcal_100g": 304,
+    "kcal_portion": 30,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169640"
+  },
+  {
+    "id": "jam",
+    "name": "варенье",
+    "synonyms": [
+      "джем"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.01,
+    "portion_g": 20,
+    "kcal_100g": 278,
+    "kcal_portion": 56,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169641"
+  },
+  {
+    "id": "croissant",
+    "name": "круассан",
+    "synonyms": [],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.06,
+    "portion_g": 60,
+    "kcal_100g": 406,
+    "kcal_portion": 244,
+    "countable": true,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174987"
+  },
+  {
+    "id": "bun",
+    "name": "булочка",
+    "synonyms": [
+      "булка сладкая",
+      "плюшка"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.06,
+    "portion_g": 60,
+    "kcal_100g": 321,
+    "kcal_portion": 193,
+    "countable": true,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174107"
+  },
+  {
+    "id": "bologna",
+    "name": "колбаса",
+    "synonyms": [
+      "варёная колбаса",
+      "докторская"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.05,
+    "portion_g": 50,
+    "kcal_100g": 211,
+    "kcal_portion": 106,
+    "flags": [
+      "processed"
+    ],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174609"
+  },
+  {
+    "id": "salami",
+    "name": "салями",
+    "synonyms": [
+      "копчёная колбаса",
+      "сервелат"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.03,
+    "portion_g": 30,
+    "kcal_100g": 336,
+    "kcal_portion": 101,
+    "flags": [
+      "processed"
+    ],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 172936"
+  },
+  {
+    "id": "sausage",
+    "name": "сосиска",
+    "synonyms": [
+      "сосиски",
+      "сардельки"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.05,
+    "portion_g": 50,
+    "kcal_100g": 315,
+    "kcal_portion": 158,
+    "countable": true,
+    "flags": [
+      "processed"
+    ],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 173862"
+  },
+  {
+    "id": "ham",
+    "name": "ветчина",
+    "synonyms": [],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.04,
+    "portion_g": 30,
+    "kcal_100g": 164,
+    "kcal_portion": 49,
+    "flags": [
+      "processed"
+    ],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 173864"
+  },
+  {
+    "id": "bacon",
+    "name": "бекон",
+    "synonyms": [],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.02,
+    "portion_g": 15,
+    "kcal_100g": 548,
+    "kcal_portion": 82,
+    "flags": [
+      "processed"
+    ],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 167914"
+  },
+  {
+    "id": "chips",
+    "name": "чипсы",
+    "synonyms": [],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.03,
+    "portion_g": 30,
+    "kcal_100g": 532,
+    "kcal_portion": 160,
+    "flags": [
+      "fried"
+    ],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169677"
+  },
+  {
+    "id": "corn_flakes",
+    "name": "кукурузные хлопья",
+    "synonyms": [
+      "хлопья"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.06,
+    "portion_g": 30,
+    "kcal_100g": 384,
+    "kcal_portion": 115,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174648"
+  },
+  {
+    "id": "crackers_white",
+    "name": "крекеры",
+    "synonyms": [
+      "сушки",
+      "сухарики"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.02,
+    "portion_g": 20,
+    "kcal_100g": 510,
+    "kcal_portion": 102,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174982"
+  },
+  {
+    "id": "waffle",
+    "name": "вафли",
+    "synonyms": [
+      "вафля"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.03,
+    "portion_g": 35,
+    "kcal_100g": 312,
+    "kcal_portion": 109,
+    "countable": true,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 175048"
+  },
+  {
+    "id": "marshmallow",
+    "name": "зефир",
+    "synonyms": [
+      "пастила"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.02,
+    "portion_g": 30,
+    "kcal_100g": 318,
+    "kcal_portion": 95,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 167995"
+  },
+  {
+    "id": "chicken",
+    "name": "курица",
+    "synonyms": [
+      "куриное мясо",
+      "курицы",
+      "курицей",
+      "курочка"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.25,
+    "portion_g": 120,
+    "kcal_100g": 190,
+    "kcal_portion": 228,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171054"
+  },
+  {
+    "id": "chicken_breast",
+    "name": "куриная грудка",
+    "synonyms": [
+      "грудка",
+      "филе курицы",
+      "куриное филе"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.25,
+    "portion_g": 120,
+    "kcal_100g": 165,
+    "kcal_portion": 198,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171477"
+  },
+  {
+    "id": "chicken_thigh",
+    "name": "куриное бедро",
+    "synonyms": [
+      "бедро",
+      "окорочок"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.25,
+    "portion_g": 120,
+    "kcal_100g": 179,
+    "kcal_portion": 215,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 172388"
+  },
+  {
+    "id": "turkey",
+    "name": "индейка",
+    "synonyms": [
+      "индейки"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.25,
+    "portion_g": 120,
+    "kcal_100g": 159,
+    "kcal_portion": 191,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171481"
+  },
+  {
+    "id": "beef",
+    "name": "говядина",
+    "synonyms": [
+      "говядины"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.25,
+    "portion_g": 120,
+    "kcal_100g": 257,
+    "kcal_portion": 308,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168729"
+  },
+  {
+    "id": "ground_beef",
+    "name": "фарш",
+    "synonyms": [
+      "мясной фарш"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.2,
+    "portion_g": 100,
+    "kcal_100g": 250,
+    "kcal_portion": 250,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174032"
+  },
+  {
+    "id": "pork",
+    "name": "свинина",
+    "synonyms": [
+      "свинины"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.25,
+    "portion_g": 120,
+    "kcal_100g": 248,
+    "kcal_portion": 298,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 167821"
+  },
+  {
+    "id": "liver",
+    "name": "куриная печень",
+    "synonyms": [
+      "печёнка",
+      "печенка"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.15,
+    "portion_g": 100,
+    "kcal_100g": 167,
+    "kcal_portion": 167,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171061"
+  },
+  {
+    "id": "salmon",
+    "name": "лосось",
+    "synonyms": [
+      "сёмга",
+      "красная рыба"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.25,
+    "portion_g": 120,
+    "kcal_100g": 206,
+    "kcal_portion": 247,
+    "flags": [
+      "healthy_fat"
+    ],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 175168"
+  },
+  {
+    "id": "trout",
+    "name": "форель",
+    "synonyms": [],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.25,
+    "portion_g": 120,
+    "kcal_100g": 168,
+    "kcal_portion": 202,
+    "flags": [
+      "healthy_fat"
+    ],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 173718"
+  },
+  {
+    "id": "cod",
+    "name": "треска",
+    "synonyms": [],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.25,
+    "portion_g": 120,
+    "kcal_100g": 105,
+    "kcal_portion": 126,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171956"
+  },
+  {
+    "id": "pollock",
+    "name": "минтай",
+    "synonyms": [
+      "хек",
+      "белая рыба"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.25,
+    "portion_g": 120,
+    "kcal_100g": 86.6,
+    "kcal_portion": 104,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 173726"
+  },
+  {
+    "id": "fish",
+    "name": "рыба",
+    "synonyms": [
+      "запечённая рыба",
+      "рыбы"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.25,
+    "portion_g": 120,
+    "kcal_100g": 105,
+    "kcal_portion": 126,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171956"
+  },
+  {
+    "id": "tuna",
+    "name": "тунец",
+    "synonyms": [
+      "консервированный тунец"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.15,
+    "portion_g": 80,
+    "kcal_100g": 86,
+    "kcal_portion": 69,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 173709"
+  },
+  {
+    "id": "mackerel",
+    "name": "скумбрия",
+    "synonyms": [],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.2,
+    "portion_g": 100,
+    "kcal_100g": 262,
+    "kcal_portion": 262,
+    "flags": [
+      "healthy_fat"
+    ],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 175120"
+  },
+  {
+    "id": "herring",
+    "name": "селёдка",
+    "synonyms": [
+      "сельдь"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.08,
+    "portion_g": 50,
+    "kcal_100g": 262,
+    "kcal_portion": 131,
+    "flags": [
+      "processed"
+    ],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 175118"
+  },
+  {
+    "id": "shrimp",
+    "name": "креветки",
+    "synonyms": [
+      "креветка"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.15,
+    "portion_g": 100,
+    "kcal_100g": 99,
+    "kcal_portion": 99,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 175180"
+  },
+  {
+    "id": "squid",
+    "name": "кальмар",
+    "synonyms": [
+      "кальмары"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.15,
+    "portion_g": 100,
+    "kcal_100g": 175,
+    "kcal_portion": 175,
+    "flags": [
+      "fried"
+    ],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171982"
+  },
+  {
+    "id": "crab_sticks",
+    "name": "крабовые палочки",
+    "synonyms": [],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.08,
+    "portion_g": 60,
+    "kcal_100g": 95,
+    "kcal_portion": 57,
+    "flags": [
+      "processed"
+    ],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174203"
+  },
+  {
+    "id": "egg",
+    "name": "яйцо",
+    "synonyms": [
+      "яйца",
+      "яиц",
+      "варёное яйцо",
+      "варёные яйца",
+      "яйцо всмятку"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.07,
+    "portion_g": 50,
+    "kcal_100g": 155,
+    "kcal_portion": 78,
+    "countable": true,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 173424"
+  },
+  {
+    "id": "fried_egg",
+    "name": "яичница",
+    "synonyms": [
+      "жареное яйцо",
+      "жареные яйца",
+      "яичницы",
+      "глазунья"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.07,
+    "portion_g": 50,
+    "kcal_100g": 196,
+    "kcal_portion": 98,
+    "countable": true,
+    "flags": [
+      "fried"
+    ],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 173423"
+  },
+  {
+    "id": "omelet",
+    "name": "омлет",
+    "synonyms": [],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.2,
+    "portion_g": 120,
+    "kcal_100g": 154,
+    "kcal_portion": 185,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 172185"
+  },
+  {
+    "id": "egg_white",
+    "name": "белок яйца",
+    "synonyms": [
+      "яичный белок"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.04,
+    "portion_g": 33,
+    "kcal_100g": 52,
+    "kcal_portion": 17,
+    "countable": true,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 172183"
+  },
+  {
+    "id": "kidney_beans",
+    "name": "фасоль",
+    "synonyms": [
+      "красная фасоль"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.25,
+    "portion_g": 150,
+    "kcal_100g": 127,
+    "kcal_portion": 191,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 175194"
+  },
+  {
+    "id": "chickpeas",
+    "name": "нут",
+    "synonyms": [],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.25,
+    "portion_g": 150,
+    "kcal_100g": 164,
+    "kcal_portion": 246,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 173757"
+  },
+  {
+    "id": "lentils",
+    "name": "чечевица",
+    "synonyms": [],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.25,
+    "portion_g": 150,
+    "kcal_100g": 116,
+    "kcal_portion": 174,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 172421"
+  },
+  {
+    "id": "split_peas",
+    "name": "горох",
+    "synonyms": [
+      "гороховая каша"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.25,
+    "portion_g": 150,
+    "kcal_100g": 118,
+    "kcal_portion": 177,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 172429"
+  },
+  {
+    "id": "edamame",
+    "name": "эдамаме",
+    "synonyms": [
+      "соевые бобы"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.15,
+    "portion_g": 100,
+    "kcal_100g": 121,
+    "kcal_portion": 121,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168411"
+  },
+  {
+    "id": "tofu",
+    "name": "тофу",
+    "synonyms": [],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.2,
+    "portion_g": 120,
+    "kcal_100g": 144,
+    "kcal_portion": 173,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 172475"
+  },
+  {
+    "id": "hummus",
+    "name": "хумус",
+    "synonyms": [],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.05,
+    "portion_g": 50,
+    "kcal_100g": 237,
+    "kcal_portion": 119,
+    "flags": [
+      "healthy_fat"
+    ],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174289"
+  },
+  {
+    "id": "walnuts",
+    "name": "грецкие орехи",
+    "synonyms": [
+      "грецкий орех"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.05,
+    "portion_g": 30,
+    "kcal_100g": 654,
+    "kcal_portion": 196,
+    "flags": [
+      "healthy_fat"
+    ],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170187"
+  },
+  {
+    "id": "nuts",
+    "name": "орехи",
+    "synonyms": [
+      "орешки",
+      "горсть орехов"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.05,
+    "portion_g": 30,
+    "kcal_100g": 607,
+    "kcal_portion": 182,
+    "flags": [
+      "healthy_fat"
+    ],
+    "recommendable": true,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170585"
+  },
+  {
+    "id": "almonds",
+    "name": "миндаль",
+    "synonyms": [],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.05,
+    "portion_g": 30,
+    "kcal_100g": 579,
+    "kcal_portion": 174,
+    "flags": [
+      "healthy_fat"
+    ],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170567"
+  },
+  {
+    "id": "hazelnuts",
+    "name": "фундук",
+    "synonyms": [
+      "лесной орех"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.05,
+    "portion_g": 30,
+    "kcal_100g": 628,
+    "kcal_portion": 188,
+    "flags": [
+      "healthy_fat"
+    ],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170581"
+  },
+  {
+    "id": "cashews",
+    "name": "кешью",
+    "synonyms": [],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.05,
+    "portion_g": 30,
+    "kcal_100g": 553,
+    "kcal_portion": 166,
+    "flags": [
+      "healthy_fat"
+    ],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170162"
+  },
+  {
+    "id": "peanuts",
+    "name": "арахис",
+    "synonyms": [],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.05,
+    "portion_g": 30,
+    "kcal_100g": 587,
+    "kcal_portion": 176,
+    "flags": [
+      "healthy_fat"
+    ],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 173806"
+  },
+  {
+    "id": "peanut_butter",
+    "name": "арахисовая паста",
+    "synonyms": [
+      "арахисовое масло"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.02,
+    "portion_g": 16,
+    "kcal_100g": 598,
+    "kcal_portion": 96,
+    "flags": [
+      "healthy_fat"
+    ],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 172470"
+  },
+  {
+    "id": "pumpkin_seeds",
+    "name": "семена тыквы",
+    "synonyms": [
+      "тыквенные семечки"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.02,
+    "portion_g": 15,
+    "kcal_100g": 559,
+    "kcal_portion": 84,
+    "flags": [
+      "healthy_fat"
+    ],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170556"
+  },
+  {
+    "id": "sunflower_seeds",
+    "name": "семечки",
+    "synonyms": [
+      "семена подсолнечника"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.02,
+    "portion_g": 20,
+    "kcal_100g": 584,
+    "kcal_portion": 117,
+    "flags": [
+      "healthy_fat"
+    ],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170562"
+  },
+  {
+    "id": "chia",
+    "name": "семена чиа",
+    "synonyms": [
+      "чиа"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.02,
+    "portion_g": 15,
+    "kcal_100g": 486,
+    "kcal_portion": 73,
+    "flags": [
+      "healthy_fat"
+    ],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170554"
+  },
+  {
+    "id": "flaxseed",
+    "name": "льняное семя",
+    "synonyms": [
+      "семена льна"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.01,
+    "portion_g": 10,
+    "kcal_100g": 534,
+    "kcal_portion": 53,
+    "flags": [
+      "healthy_fat"
+    ],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169414"
+  },
+  {
+    "id": "sesame",
+    "name": "кунжут",
+    "synonyms": [],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.01,
+    "portion_g": 10,
+    "kcal_100g": 573,
+    "kcal_portion": 57,
+    "flags": [
+      "healthy_fat"
+    ],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170150"
+  },
+  {
+    "id": "cottage_cheese",
+    "name": "творог",
+    "synonyms": [
+      "творога",
+      "творожок"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.2,
+    "portion_g": 150,
+    "kcal_100g": 81,
+    "kcal_portion": 122,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 172182"
+  },
+  {
+    "id": "cream_cheese",
+    "name": "творожный сыр",
+    "synonyms": [
+      "сливочный сыр",
+      "крем-чиз"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.03,
+    "portion_g": 30,
+    "kcal_100g": 350,
+    "kcal_portion": 105,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 173418"
+  },
+  {
+    "id": "cheese",
+    "name": "сыр",
+    "synonyms": [
+      "твёрдый сыр",
+      "сыра",
+      "сыром"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.03,
+    "portion_g": 30,
+    "kcal_100g": 356,
+    "kcal_portion": 107,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171241"
+  },
+  {
+    "id": "mozzarella",
+    "name": "моцарелла",
+    "synonyms": [],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.05,
+    "portion_g": 50,
+    "kcal_100g": 299,
+    "kcal_portion": 150,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170845"
+  },
+  {
+    "id": "feta",
+    "name": "фета",
+    "synonyms": [
+      "брынза"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.04,
+    "portion_g": 40,
+    "kcal_100g": 265,
+    "kcal_portion": 106,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 173420"
+  },
+  {
+    "id": "yogurt",
+    "name": "йогурт",
+    "synonyms": [
+      "натуральный йогурт"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.1,
+    "portion_g": 150,
+    "kcal_100g": 61,
+    "kcal_portion": 92,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171284"
+  },
+  {
+    "id": "greek_yogurt",
+    "name": "греческий йогурт",
+    "synonyms": [],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.1,
+    "portion_g": 150,
+    "kcal_100g": 59,
+    "kcal_portion": 89,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170894"
+  },
+  {
+    "id": "milk_product",
+    "name": "молоко",
+    "synonyms": [
+      "молока",
+      "молоком"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.05,
+    "portion_g": 100,
+    "kcal_100g": 50,
+    "kcal_portion": 50,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171267"
+  },
+  {
+    "id": "semi_cutlet",
+    "name": "куриные котлеты",
+    "synonyms": [
+      "котлета",
+      "котлеты",
+      "котлет",
+      "полуфабрикат",
+      "каштанчики"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.1,
+    "portion_g": 75,
+    "kcal_100g": 287,
+    "kcal_portion": 215,
+    "countable": true,
+    "flags": [
+      "processed"
+    ],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171513"
+  },
+  {
+    "id": "nuggets",
+    "name": "наггетсы",
+    "synonyms": [],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.15,
+    "portion_g": 100,
+    "kcal_100g": 271,
+    "kcal_portion": 271,
+    "flags": [
+      "processed",
+      "fried"
+    ],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 173321"
+  },
+  {
+    "id": "meatballs",
+    "name": "фрикадельки",
+    "synonyms": [
+      "тефтельки"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.15,
+    "portion_g": 100,
+    "kcal_100g": 250,
+    "kcal_portion": 250,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174032"
+  },
+  {
+    "id": "olive_oil",
+    "name": "оливковое масло",
+    "synonyms": [],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0,
+    "portion_g": 10,
+    "kcal_100g": 884,
+    "kcal_portion": 88,
+    "flags": [
+      "healthy_fat"
+    ],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171413"
+  },
+  {
+    "id": "sunflower_oil",
+    "name": "подсолнечное масло",
+    "synonyms": [
+      "растительное масло",
+      "масло растительное"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0,
+    "portion_g": 10,
+    "kcal_100g": 884,
+    "kcal_portion": 88,
+    "flags": [
+      "healthy_fat"
+    ],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171025"
+  },
+  {
+    "id": "flaxseed_oil",
+    "name": "льняное масло",
+    "synonyms": [],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0,
+    "portion_g": 10,
+    "kcal_100g": 884,
+    "kcal_portion": 88,
+    "flags": [
+      "healthy_fat"
+    ],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 167702"
+  },
+  {
+    "id": "butter",
+    "name": "сливочное масло",
+    "synonyms": [
+      "масло сливочное"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0,
+    "portion_g": 10,
+    "kcal_100g": 717,
+    "kcal_portion": 72,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 173410"
+  },
+  {
+    "id": "mayo",
+    "name": "майонез",
+    "synonyms": [],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.02,
+    "portion_g": 15,
+    "kcal_100g": 680,
+    "kcal_portion": 102,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171009"
+  },
+  {
+    "id": "ketchup",
+    "name": "кетчуп",
+    "synonyms": [],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0,
+    "portion_g": 15,
+    "kcal_100g": 101,
+    "kcal_portion": 15,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168556"
+  },
+  {
+    "id": "sour_cream",
+    "name": "сметана",
+    "synonyms": [
+      "сметаны",
+      "сметаной"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.02,
+    "portion_g": 20,
+    "kcal_100g": 198,
+    "kcal_portion": 40,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171257"
+  },
+  {
+    "id": "soy_sauce",
+    "name": "соевый соус",
+    "synonyms": [],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0,
+    "portion_g": 10,
+    "kcal_100g": 53,
+    "kcal_portion": 5,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174277"
+  },
+  {
+    "id": "mustard",
+    "name": "горчица",
+    "synonyms": [],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0,
+    "portion_g": 5,
+    "kcal_100g": 60,
+    "kcal_portion": 3,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 172234"
+  },
+  {
+    "id": "pesto",
+    "name": "песто",
+    "synonyms": [],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0,
+    "portion_g": 15,
+    "kcal_100g": 418,
+    "kcal_portion": 63,
+    "flags": [
+      "healthy_fat"
+    ],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171579"
+  },
+  {
+    "id": "sweet_potato",
+    "name": "батат",
+    "synonyms": [
+      "сладкий картофель"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.2,
+    "portion_g": 150,
+    "kcal_100g": 90,
+    "kcal_portion": 135,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168483"
+  },
+  {
+    "id": "turnip",
+    "name": "репа",
+    "synonyms": [
+      "редька"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.12,
+    "portion_g": 100,
+    "kcal_100g": 22,
+    "kcal_portion": 22,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170058"
+  },
+  {
+    "id": "fig",
+    "name": "инжир",
+    "synonyms": [],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.05,
+    "portion_g": 50,
+    "kcal_100g": 74,
+    "kcal_portion": 37,
+    "countable": true,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 173021"
+  },
+  {
+    "id": "lime",
+    "name": "лайм",
+    "synonyms": [],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0,
+    "portion_g": 20,
+    "kcal_100g": 30,
+    "kcal_portion": 6,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168155"
+  },
+  {
+    "id": "currant",
+    "name": "смородина",
+    "synonyms": [],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.1,
+    "portion_g": 100,
+    "kcal_100g": 63,
+    "kcal_portion": 63,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 173963"
+  },
+  {
+    "id": "gooseberry",
+    "name": "крыжовник",
+    "synonyms": [],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.1,
+    "portion_g": 100,
+    "kcal_100g": 44,
+    "kcal_portion": 44,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 173030"
+  },
+  {
+    "id": "cranberry",
+    "name": "клюква",
+    "synonyms": [],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.05,
+    "portion_g": 50,
+    "kcal_100g": 46,
+    "kcal_portion": 23,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171722"
+  },
+  {
+    "id": "sea_buckthorn",
+    "name": "облепиха",
+    "synonyms": [],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.05,
+    "portion_g": 50,
+    "kcal_100g": 63,
+    "kcal_portion": 32,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 173963"
+  },
+  {
+    "id": "dried_cranberry",
+    "name": "сушёная клюква",
+    "synonyms": [
+      "вяленая клюква"
+    ],
+    "kind": "product",
+    "group": "fruits",
+    "plate_share": 0.03,
+    "portion_g": 30,
+    "kcal_100g": 308,
+    "kcal_portion": 92,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171723"
+  },
+  {
+    "id": "duck",
+    "name": "утка",
+    "synonyms": [],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.25,
+    "portion_g": 120,
+    "kcal_100g": 201,
+    "kcal_portion": 241,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 172411"
+  },
+  {
+    "id": "rabbit",
+    "name": "кролик",
+    "synonyms": [
+      "крольчатина"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.25,
+    "portion_g": 120,
+    "kcal_100g": 197,
+    "kcal_portion": 236,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 172522"
+  },
+  {
+    "id": "lamb",
+    "name": "баранина",
+    "synonyms": [],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.25,
+    "portion_g": 120,
+    "kcal_100g": 180,
+    "kcal_portion": 216,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 172487"
+  },
+  {
+    "id": "veal",
+    "name": "телятина",
+    "synonyms": [],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.25,
+    "portion_g": 120,
+    "kcal_100g": 150,
+    "kcal_portion": 180,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 173822"
+  },
+  {
+    "id": "sardines",
+    "name": "сардины",
+    "synonyms": [
+      "шпроты"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.12,
+    "portion_g": 80,
+    "kcal_100g": 208,
+    "kcal_portion": 166,
+    "flags": [
+      "healthy_fat"
+    ],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 175139"
+  },
+  {
+    "id": "pink_salmon",
+    "name": "горбуша",
+    "synonyms": [
+      "кета"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.25,
+    "portion_g": 120,
+    "kcal_100g": 153,
+    "kcal_portion": 184,
+    "flags": [
+      "healthy_fat"
+    ],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 172001"
+  },
+  {
+    "id": "chicken_hearts",
+    "name": "куриные сердечки",
+    "synonyms": [
+      "сердечки"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.15,
+    "portion_g": 100,
+    "kcal_100g": 185,
+    "kcal_portion": 185,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171059"
+  },
+  {
+    "id": "processed_cheese",
+    "name": "плавленый сыр",
+    "synonyms": [
+      "сырок плавленый"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.03,
+    "portion_g": 30,
+    "kcal_100g": 366,
+    "kcal_portion": 110,
+    "flags": [
+      "processed"
+    ],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170853"
+  },
+  {
+    "id": "sweet_curd",
+    "name": "сладкий творожок",
+    "synonyms": [
+      "творожная масса",
+      "глазированный сырок"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.1,
+    "portion_g": 100,
+    "kcal_100g": 150,
+    "kcal_portion": 150,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170851"
+  },
+  {
+    "id": "ricotta",
+    "name": "рикотта",
+    "synonyms": [],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.06,
+    "portion_g": 60,
+    "kcal_100g": 138,
+    "kcal_portion": 83,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171248"
+  },
+  {
+    "id": "parmesan",
+    "name": "пармезан",
+    "synonyms": [],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.02,
+    "portion_g": 15,
+    "kcal_100g": 392,
+    "kcal_portion": 59,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170848"
+  },
+  {
+    "id": "soba",
+    "name": "гречневая лапша",
+    "synonyms": [
+      "соба"
+    ],
+    "kind": "product",
+    "group": "whole_grains",
+    "plate_share": 0.25,
+    "portion_g": 180,
+    "kcal_100g": 99,
+    "kcal_portion": 178,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168907"
+  },
+  {
+    "id": "oat_bran",
+    "name": "овсяные отруби",
+    "synonyms": [
+      "отруби"
+    ],
+    "kind": "product",
+    "group": "whole_grains",
+    "plate_share": 0.03,
+    "portion_g": 20,
+    "kcal_100g": 246,
+    "kcal_portion": 49,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168872"
+  },
+  {
+    "id": "rice_noodles",
+    "name": "рисовая лапша",
+    "synonyms": [
+      "фунчоза"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.25,
+    "portion_g": 180,
+    "kcal_100g": 108,
+    "kcal_portion": 194,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168914"
+  },
+  {
+    "id": "noodles",
+    "name": "лапша",
+    "synonyms": [
+      "вермишель"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.25,
+    "portion_g": 180,
+    "kcal_100g": 138,
+    "kcal_portion": 248,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168919"
+  },
+  {
+    "id": "rice_cakes",
+    "name": "рисовые хлебцы",
+    "synonyms": [],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.02,
+    "portion_g": 9,
+    "kcal_100g": 387,
+    "kcal_portion": 35,
+    "countable": true,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170250"
+  },
+  {
+    "id": "gingerbread",
+    "name": "пряник",
+    "synonyms": [
+      "пряники"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.03,
+    "portion_g": 30,
+    "kcal_100g": 416,
+    "kcal_portion": 125,
+    "countable": true,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174956"
+  },
+  {
+    "id": "halva",
+    "name": "халва",
+    "synonyms": [],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.03,
+    "portion_g": 30,
+    "kcal_100g": 516,
+    "kcal_portion": 155,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169588"
+  },
+  {
+    "id": "marmalade",
+    "name": "мармелад",
+    "synonyms": [],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.02,
+    "portion_g": 30,
+    "kcal_100g": 396,
+    "kcal_portion": 119,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 167989"
+  },
+  {
+    "id": "condensed_milk",
+    "name": "сгущёнка",
+    "synonyms": [
+      "сгущенка",
+      "сгущённое молоко"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.01,
+    "portion_g": 20,
+    "kcal_100g": 321,
+    "kcal_portion": 64,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171275"
+  },
+  {
+    "id": "syrup",
+    "name": "сироп",
+    "synonyms": [
+      "кленовый сироп"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0,
+    "portion_g": 15,
+    "kcal_100g": 260,
+    "kcal_portion": 39,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169661"
+  },
+  {
+    "id": "nutella",
+    "name": "нутелла",
+    "synonyms": [
+      "шоколадная паста"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.01,
+    "portion_g": 15,
+    "kcal_100g": 539,
+    "kcal_portion": 81,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168000"
+  },
+  {
+    "id": "protein_bar",
+    "name": "протеиновый батончик",
+    "synonyms": [],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.04,
+    "portion_g": 50,
+    "kcal_100g": 412,
+    "kcal_portion": 206,
+    "countable": true,
+    "flags": [
+      "processed"
+    ],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 173158"
+  },
+  {
+    "id": "cereal_bar",
+    "name": "батончик мюсли",
+    "synonyms": [
+      "злаковый батончик"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.03,
+    "portion_g": 30,
+    "kcal_100g": 448,
+    "kcal_portion": 134,
+    "countable": true,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 167544"
+  },
+  {
+    "id": "salo",
+    "name": "сало",
+    "synonyms": [
+      "шпик",
+      "соленое сало"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.02,
+    "portion_g": 20,
+    "kcal_100g": 812,
+    "kcal_portion": 162,
+    "flags": [
+      "processed"
+    ],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 167811"
+  },
+  {
+    "id": "seaweed",
+    "name": "морская капуста",
+    "synonyms": [
+      "ламинария"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.12,
+    "portion_g": 100,
+    "kcal_100g": 43,
+    "kcal_portion": 43,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168457"
+  },
+  {
+    "id": "falafel",
+    "name": "фалафель",
+    "synonyms": [],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.04,
+    "portion_g": 17,
+    "kcal_100g": 333,
+    "kcal_portion": 57,
+    "countable": true,
+    "flags": [
+      "fried"
+    ],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 172455"
+  },
+  {
+    "id": "pound_cake",
+    "name": "кекс",
+    "synonyms": [
+      "кексы"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.05,
+    "portion_g": 60,
+    "kcal_100g": 353,
+    "kcal_portion": 212,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 172704"
+  },
+  {
+    "id": "donut",
+    "name": "пончик",
+    "synonyms": [
+      "пончики",
+      "пышка"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.05,
+    "portion_g": 50,
+    "kcal_100g": 434,
+    "kcal_portion": 217,
+    "countable": true,
+    "flags": [
+      "sweet",
+      "fried"
+    ],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174990"
+  },
+  {
+    "id": "eclair",
+    "name": "эклер",
+    "synonyms": [
+      "эклеры",
+      "заварное пирожное"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.05,
+    "portion_g": 70,
+    "kcal_100g": 334,
+    "kcal_portion": 234,
+    "countable": true,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 167534"
+  },
+  {
+    "id": "muffin",
+    "name": "маффин",
+    "synonyms": [
+      "маффины"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.06,
+    "portion_g": 110,
+    "kcal_100g": 375,
+    "kcal_portion": 413,
+    "countable": true,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 172765"
+  },
+  {
+    "id": "oat_cookie",
+    "name": "овсяное печенье",
+    "synonyms": [],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.02,
+    "portion_g": 15,
+    "kcal_100g": 450,
+    "kcal_portion": 68,
+    "countable": true,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 172725"
+  },
+  {
+    "id": "choc_bar",
+    "name": "шоколадный батончик",
+    "synonyms": [
+      "сникерс",
+      "батончик"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.04,
+    "portion_g": 50,
+    "kcal_100g": 491,
+    "kcal_portion": 246,
+    "countable": true,
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169589"
+  },
+  {
+    "id": "cream",
+    "name": "сливки",
+    "synonyms": [],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0,
+    "portion_g": 20,
+    "kcal_100g": 195,
+    "kcal_portion": 39,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170857"
+  },
+  {
+    "id": "tomato_paste",
+    "name": "томатная паста",
+    "synonyms": [],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.01,
+    "portion_g": 20,
+    "kcal_100g": 82,
+    "kcal_portion": 16,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170459"
+  },
+  {
+    "id": "horseradish",
+    "name": "хрен",
+    "synonyms": [],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0,
+    "portion_g": 10,
+    "kcal_100g": 48,
+    "kcal_portion": 5,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 173472"
+  },
+  {
+    "id": "pickled_mushrooms",
+    "name": "маринованные грибы",
+    "synonyms": [
+      "грибы маринованные",
+      "опята"
+    ],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.08,
+    "portion_g": 60,
+    "kcal_100g": 25,
+    "kcal_portion": 15,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169254"
+  },
+  {
+    "id": "red_caviar",
+    "name": "красная икра",
+    "synonyms": [
+      "икра"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.01,
+    "portion_g": 15,
+    "kcal_100g": 264,
+    "kcal_portion": 40,
+    "flags": [
+      "processed"
+    ],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174188"
+  },
+  {
+    "id": "chicken_wings",
+    "name": "куриные крылья",
+    "synonyms": [
+      "крылышки",
+      "крылья"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.2,
+    "portion_g": 120,
+    "kcal_100g": 254,
+    "kcal_portion": 305,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 173630"
+  },
+  {
+    "id": "chicken_drumstick",
+    "name": "куриная голень",
+    "synonyms": [
+      "голень",
+      "ножки куриные"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.25,
+    "portion_g": 120,
+    "kcal_100g": 155,
+    "kcal_portion": 186,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 172376"
+  },
+  {
+    "id": "beef_tongue",
+    "name": "говяжий язык",
+    "synonyms": [
+      "язык"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.12,
+    "portion_g": 80,
+    "kcal_100g": 284,
+    "kcal_portion": 227,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170598"
+  },
+  {
+    "id": "gizzards",
+    "name": "куриные желудки",
+    "synonyms": [
+      "желудочки"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.15,
+    "portion_g": 100,
+    "kcal_100g": 154,
+    "kcal_portion": 154,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171457"
+  },
+  {
+    "id": "zander",
+    "name": "судак",
+    "synonyms": [],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.25,
+    "portion_g": 120,
+    "kcal_100g": 119,
+    "kcal_portion": 143,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171997"
+  },
+  {
+    "id": "carp",
+    "name": "карп",
+    "synonyms": [
+      "карась"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.25,
+    "portion_g": 120,
+    "kcal_100g": 162,
+    "kcal_portion": 194,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174185"
+  },
+  {
+    "id": "pike",
+    "name": "щука",
+    "synonyms": [],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.25,
+    "portion_g": 120,
+    "kcal_100g": 113,
+    "kcal_portion": 136,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 175127"
+  },
+  {
+    "id": "mussels",
+    "name": "мидии",
+    "synonyms": [],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.15,
+    "portion_g": 100,
+    "kcal_100g": 172,
+    "kcal_portion": 172,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174217"
+  },
+  {
+    "id": "corn_grits",
+    "name": "кукурузная каша",
+    "synonyms": [
+      "кукурузная крупа",
+      "мамалыга"
+    ],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.25,
+    "portion_g": 200,
+    "kcal_100g": 71,
+    "kcal_portion": 142,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171655"
+  },
+  {
+    "id": "sorrel",
+    "name": "щавель",
+    "synonyms": [],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.06,
+    "portion_g": 50,
+    "kcal_100g": 22,
+    "kcal_portion": 11,
+    "flags": [],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170076"
+  },
+  {
+    "id": "kohlrabi",
+    "name": "кольраби",
+    "synonyms": [],
+    "kind": "product",
+    "group": "vegetables",
+    "plate_share": 0.12,
+    "portion_g": 100,
+    "kcal_100g": 27,
+    "kcal_portion": 27,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168424"
+  },
+  {
+    "id": "corn_puffs",
+    "name": "кукурузные палочки",
+    "synonyms": [],
+    "kind": "product",
+    "group": "outside",
+    "plate_share": 0.03,
+    "portion_g": 30,
+    "kcal_100g": 567,
+    "kcal_portion": 170,
+    "flags": [
+      "processed"
+    ],
+    "recommendable": false,
+    "confidence": "low",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 167949"
+  },
+  {
+    "id": "canned_beans",
+    "name": "консервированная фасоль",
+    "synonyms": [
+      "фасоль в томате"
+    ],
+    "kind": "product",
+    "group": "protein",
+    "plate_share": 0.2,
+    "portion_g": 130,
+    "kcal_100g": 94,
+    "kcal_portion": 122,
+    "flags": [],
+    "recommendable": true,
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 175182"
+  },
+  {
+    "id": "water",
+    "name": "вода",
+    "synonyms": [
+      "воды",
+      "стакан воды"
+    ],
+    "kind": "drink",
+    "kcal_100ml": 0,
+    "flags": [],
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174158"
+  },
+  {
+    "id": "tea",
+    "name": "чай",
+    "synonyms": [
+      "чай без сахара",
+      "зелёный чай",
+      "чёрный чай"
+    ],
+    "kind": "drink",
+    "kcal_100ml": 1,
+    "flags": [],
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 173227"
+  },
+  {
+    "id": "tea_sugar",
+    "name": "чай с сахаром",
+    "synonyms": [
+      "сладкий чай"
+    ],
+    "kind": "drink",
+    "kcal_100ml": 8,
+    "flags": [
+      "sweet"
+    ],
+    "confidence": "medium",
+    "source": "оценка по типичному рецепту (без внешнего источника)"
+  },
+  {
+    "id": "coffee",
+    "name": "кофе",
+    "synonyms": [
+      "чёрный кофе",
+      "американо",
+      "эспрессо"
+    ],
+    "kind": "drink",
+    "kcal_100ml": 1,
+    "flags": [],
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171890"
+  },
+  {
+    "id": "coffee_milk",
+    "name": "кофе с молоком",
+    "synonyms": [],
+    "kind": "drink",
+    "kcal_100ml": 10,
+    "flags": [],
+    "confidence": "medium",
+    "source": "оценка по типичному рецепту (без внешнего источника)"
+  },
+  {
+    "id": "cappuccino",
+    "name": "капучино",
+    "synonyms": [
+      "латте",
+      "флэт уайт"
+    ],
+    "kind": "drink",
+    "kcal_100ml": 40,
+    "flags": [],
+    "confidence": "medium",
+    "source": "оценка по типичному рецепту (без внешнего источника)"
+  },
+  {
+    "id": "milk",
+    "name": "молоко",
+    "synonyms": [
+      "стакан молока"
+    ],
+    "kind": "drink",
+    "kcal_100ml": 50,
+    "flags": [],
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171267"
+  },
+  {
+    "id": "kefir",
+    "name": "кефир",
+    "synonyms": [
+      "ряженка"
+    ],
+    "kind": "drink",
+    "kcal_100ml": 43,
+    "flags": [],
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170904"
+  },
+  {
+    "id": "orange_juice",
+    "name": "апельсиновый сок",
+    "synonyms": [
+      "сок апельсиновый",
+      "фреш"
+    ],
+    "kind": "drink",
+    "kcal_100ml": 45,
+    "flags": [
+      "sweet"
+    ],
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 169098"
+  },
+  {
+    "id": "apple_juice",
+    "name": "яблочный сок",
+    "synonyms": [
+      "сок",
+      "сок яблочный"
+    ],
+    "kind": "drink",
+    "kcal_100ml": 46,
+    "flags": [
+      "sweet"
+    ],
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 173933"
+  },
+  {
+    "id": "mors",
+    "name": "морс",
+    "synonyms": [
+      "компот"
+    ],
+    "kind": "drink",
+    "kcal_100ml": 54,
+    "flags": [
+      "sweet"
+    ],
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171903"
+  },
+  {
+    "id": "cola",
+    "name": "газировка",
+    "synonyms": [
+      "кола",
+      "лимонад",
+      "сладкая газировка"
+    ],
+    "kind": "drink",
+    "kcal_100ml": 42,
+    "flags": [
+      "sweet"
+    ],
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174852"
+  },
+  {
+    "id": "energy",
+    "name": "энергетик",
+    "synonyms": [
+      "энергетический напиток"
+    ],
+    "kind": "drink",
+    "kcal_100ml": 47,
+    "flags": [
+      "sweet"
+    ],
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171935"
+  },
+  {
+    "id": "smoothie",
+    "name": "смузи",
+    "synonyms": [],
+    "kind": "drink",
+    "kcal_100ml": 55,
+    "flags": [
+      "sweet"
+    ],
+    "confidence": "low",
+    "source": "оценка по типичному рецепту (без внешнего источника)"
+  },
+  {
+    "id": "cocoa",
+    "name": "какао",
+    "synonyms": [
+      "горячий шоколад"
+    ],
+    "kind": "drink",
+    "kcal_100ml": 85,
+    "flags": [
+      "sweet"
+    ],
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 171879"
+  },
+  {
+    "id": "beer",
+    "name": "пиво",
+    "synonyms": [],
+    "kind": "drink",
+    "kcal_100ml": 43,
+    "flags": [
+      "alcohol"
+    ],
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 168746"
+  },
+  {
+    "id": "red_wine",
+    "name": "красное вино",
+    "synonyms": [
+      "вино"
+    ],
+    "kind": "drink",
+    "kcal_100ml": 85,
+    "flags": [
+      "alcohol"
+    ],
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 173190"
+  },
+  {
+    "id": "white_wine",
+    "name": "белое вино",
+    "synonyms": [],
+    "kind": "drink",
+    "kcal_100ml": 82,
+    "flags": [
+      "alcohol"
+    ],
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174837"
+  },
+  {
+    "id": "vodka",
+    "name": "водка",
+    "synonyms": [
+      "крепкий алкоголь"
+    ],
+    "kind": "drink",
+    "kcal_100ml": 231,
+    "flags": [
+      "alcohol"
+    ],
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174815"
+  },
+  {
+    "id": "almond_milk",
+    "name": "миндальное молоко",
+    "synonyms": [
+      "растительное молоко"
+    ],
+    "kind": "drink",
+    "kcal_100ml": 15,
+    "flags": [],
+    "confidence": "medium",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174832"
+  },
+  {
+    "id": "protein_shake",
+    "name": "протеиновый коктейль",
+    "synonyms": [
+      "протеин"
+    ],
+    "kind": "drink",
+    "kcal_100ml": 45,
+    "flags": [],
+    "confidence": "low",
+    "source": "оценка по типичному рецепту (без внешнего источника)"
+  },
+  {
+    "id": "kvass",
+    "name": "квас",
+    "synonyms": [],
+    "kind": "drink",
+    "kcal_100ml": 27,
+    "flags": [
+      "sweet"
+    ],
+    "confidence": "low",
+    "source": "оценка по типичному рецепту (без внешнего источника)"
+  },
+  {
+    "id": "kissel",
+    "name": "кисель",
+    "synonyms": [],
+    "kind": "drink",
+    "kcal_100ml": 55,
+    "flags": [
+      "sweet"
+    ],
+    "confidence": "low",
+    "source": "оценка по типичному рецепту (без внешнего источника)"
+  },
+  {
+    "id": "tomato_juice",
+    "name": "томатный сок",
+    "synonyms": [
+      "сок томатный"
+    ],
+    "kind": "drink",
+    "kcal_100ml": 17,
+    "flags": [],
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 170545"
+  },
+  {
+    "id": "champagne",
+    "name": "шампанское",
+    "synonyms": [
+      "игристое вино",
+      "просекко"
+    ],
+    "kind": "drink",
+    "kcal_100ml": 80,
+    "flags": [
+      "alcohol"
+    ],
+    "confidence": "medium",
+    "source": "оценка по типичному рецепту (без внешнего источника)"
+  },
+  {
+    "id": "drinking_yogurt",
+    "name": "питьевой йогурт",
+    "synonyms": [
+      "йогурт питьевой"
+    ],
+    "kind": "drink",
+    "kcal_100ml": 70,
+    "flags": [
+      "sweet"
+    ],
+    "confidence": "low",
+    "source": "оценка по типичному рецепту (без внешнего источника)"
+  },
+  {
+    "id": "cognac",
+    "name": "коньяк",
+    "synonyms": [
+      "виски",
+      "ром"
+    ],
+    "kind": "drink",
+    "kcal_100ml": 231,
+    "flags": [
+      "alcohol"
+    ],
+    "confidence": "high",
+    "source": "USDA FoodData Central, SR Legacy, FDC ID 174815"
+  },
+  {
+    "id": "salad",
+    "name": "салат",
+    "synonyms": [
+      "салатик"
+    ],
+    "kind": "dish",
+    "confidence": "high",
+    "ambiguous": true,
+    "source": "требует уточнения (БП-4б)"
+  },
+  {
+    "id": "soup",
+    "name": "суп",
+    "synonyms": [
+      "супчик"
+    ],
+    "kind": "dish",
+    "confidence": "high",
+    "ambiguous": true,
+    "source": "требует уточнения (БП-4б)"
+  },
+  {
+    "id": "porridge",
+    "name": "каша",
+    "synonyms": [
+      "кашка"
+    ],
+    "kind": "dish",
+    "confidence": "high",
+    "ambiguous": true,
+    "source": "требует уточнения (БП-4б)"
+  },
+  {
+    "id": "sandwich",
+    "name": "бутерброд",
+    "synonyms": [
+      "бутерброды",
+      "сэндвич"
+    ],
+    "kind": "dish",
+    "confidence": "high",
+    "ambiguous": true,
+    "source": "требует уточнения (БП-4б)"
+  },
+  {
+    "id": "oatmeal_pancake",
+    "name": "овсяноблин",
+    "synonyms": [
+      "овсяный блин",
+      "овсяноблины"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.3,
+    "portion_g": 150,
+    "kcal_100g": 258.8,
+    "kcal_portion": 388,
+    "composition": [
+      {
+        "id": "oat_flakes",
+        "share": 0.446
+      },
+      {
+        "id": "egg",
+        "share": 0.554
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "syrniki",
+    "name": "сырники",
+    "synonyms": [
+      "сырник"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.06,
+    "portion_g": 60,
+    "kcal_100g": 136.2,
+    "kcal_portion": 82,
+    "countable": true,
+    "composition": [
+      {
+        "id": "cottage_cheese",
+        "share": 0.812
+      },
+      {
+        "id": "flour",
+        "share": 0.097
+      },
+      {
+        "id": "egg",
+        "share": 0.091
+      }
+    ],
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "oatmeal_milk",
+    "name": "овсянка на молоке",
+    "synonyms": [
+      "овсяная каша на молоке"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.25,
+    "portion_g": 250,
+    "kcal_100g": 63.7,
+    "kcal_portion": 159,
+    "composition": [
+      {
+        "id": "oatmeal",
+        "share": 0.788
+      },
+      {
+        "id": "milk_product",
+        "share": 0.212
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "rice_porridge",
+    "name": "рисовая каша",
+    "synonyms": [
+      "рисовая каша на молоке"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.25,
+    "portion_g": 250,
+    "kcal_100g": 114.9,
+    "kcal_portion": 287,
+    "composition": [
+      {
+        "id": "white_rice",
+        "share": 0.826
+      },
+      {
+        "id": "milk_product",
+        "share": 0.174
+      }
+    ],
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "semolina_milk",
+    "name": "манная каша на молоке",
+    "synonyms": [
+      "манка на молоке"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.25,
+    "portion_g": 250,
+    "kcal_100g": 69.9,
+    "kcal_portion": 175,
+    "composition": [
+      {
+        "id": "semolina",
+        "share": 0.774
+      },
+      {
+        "id": "milk_product",
+        "share": 0.226
+      }
+    ],
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "millet_porridge",
+    "name": "пшённая каша на молоке",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.25,
+    "portion_g": 250,
+    "kcal_100g": 94.9,
+    "kcal_portion": 237,
+    "composition": [
+      {
+        "id": "millet",
+        "share": 0.838
+      },
+      {
+        "id": "milk_product",
+        "share": 0.162
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "omelet_veg",
+    "name": "омлет с овощами",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.3,
+    "portion_g": 200,
+    "kcal_100g": 101.2,
+    "kcal_portion": 202,
+    "composition": [
+      {
+        "id": "omelet",
+        "share": 0.785
+      },
+      {
+        "id": "tomato",
+        "share": 0.11
+      },
+      {
+        "id": "bell_pepper",
+        "share": 0.105
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "cottage_casserole",
+    "name": "творожная запеканка",
+    "synonyms": [
+      "запеканка"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.2,
+    "portion_g": 150,
+    "kcal_100g": 101.1,
+    "kcal_portion": 152,
+    "composition": [
+      {
+        "id": "cottage_cheese",
+        "share": 0.806
+      },
+      {
+        "id": "semolina",
+        "share": 0.081
+      },
+      {
+        "id": "egg",
+        "share": 0.113
+      }
+    ],
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "pancakes_cottage",
+    "name": "блинчики с творогом",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.08,
+    "portion_g": 80,
+    "kcal_100g": 176.6,
+    "kcal_portion": 141,
+    "countable": true,
+    "composition": [
+      {
+        "id": "pancake",
+        "share": 0.607
+      },
+      {
+        "id": "cottage_cheese",
+        "share": 0.393
+      }
+    ],
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "cheese_sandwich",
+    "name": "бутерброд с сыром",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.06,
+    "portion_g": 60,
+    "kcal_100g": 338.1,
+    "kcal_portion": 203,
+    "countable": true,
+    "composition": [
+      {
+        "id": "white_bread",
+        "share": 0.769
+      },
+      {
+        "id": "cheese",
+        "share": 0.231
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "cream_cheese_toast",
+    "name": "бутерброд с творожным сыром",
+    "synonyms": [
+      "тост с творожным сыром"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.06,
+    "portion_g": 50,
+    "kcal_100g": 286.3,
+    "kcal_portion": 143,
+    "countable": true,
+    "composition": [
+      {
+        "id": "bread",
+        "share": 0.756
+      },
+      {
+        "id": "cream_cheese",
+        "share": 0.244
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "granola_yogurt",
+    "name": "гранола с йогуртом",
+    "synonyms": [
+      "йогурт с гранолой"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.2,
+    "portion_g": 200,
+    "kcal_100g": 188,
+    "kcal_portion": 376,
+    "composition": [
+      {
+        "id": "greek_yogurt",
+        "share": 0.493
+      },
+      {
+        "id": "granola",
+        "share": 0.507
+      }
+    ],
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "borscht",
+    "name": "борщ",
+    "synonyms": [
+      "борща"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.4,
+    "portion_g": 300,
+    "kcal_100g": 38.8,
+    "kcal_portion": 116,
+    "composition": [
+      {
+        "id": "beet",
+        "share": 0.285
+      },
+      {
+        "id": "cabbage",
+        "share": 0.285
+      },
+      {
+        "id": "potato",
+        "share": 0.143
+      },
+      {
+        "id": "carrot",
+        "share": 0.05
+      },
+      {
+        "id": "beef",
+        "share": 0.208
+      },
+      {
+        "id": "sour_cream",
+        "share": 0.029
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "shchi",
+    "name": "щи",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.4,
+    "portion_g": 300,
+    "kcal_100g": 33.1,
+    "kcal_portion": 99,
+    "composition": [
+      {
+        "id": "cabbage",
+        "share": 0.489
+      },
+      {
+        "id": "potato",
+        "share": 0.203
+      },
+      {
+        "id": "carrot",
+        "share": 0.071
+      },
+      {
+        "id": "beef",
+        "share": 0.237
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "chicken_soup",
+    "name": "куриный суп",
+    "synonyms": [
+      "суп с лапшой",
+      "куриный бульон с лапшой",
+      "лапша куриная"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.35,
+    "portion_g": 300,
+    "kcal_100g": 48.3,
+    "kcal_portion": 145,
+    "composition": [
+      {
+        "id": "chicken",
+        "share": 0.442
+      },
+      {
+        "id": "noodles",
+        "share": 0.295
+      },
+      {
+        "id": "carrot",
+        "share": 0.108
+      },
+      {
+        "id": "potato",
+        "share": 0.155
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "pea_soup",
+    "name": "гороховый суп",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.4,
+    "portion_g": 300,
+    "kcal_100g": 62.3,
+    "kcal_portion": 187,
+    "composition": [
+      {
+        "id": "split_peas",
+        "share": 0.635
+      },
+      {
+        "id": "potato",
+        "share": 0.173
+      },
+      {
+        "id": "carrot",
+        "share": 0.076
+      },
+      {
+        "id": "bacon",
+        "share": 0.116
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "pumpkin_soup",
+    "name": "тыквенный суп",
+    "synonyms": [
+      "суп-пюре из тыквы",
+      "крем-суп из тыквы"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.35,
+    "portion_g": 300,
+    "kcal_100g": 67.1,
+    "kcal_portion": 201,
+    "composition": [
+      {
+        "id": "pumpkin",
+        "share": 0.942
+      },
+      {
+        "id": "sour_cream",
+        "share": 0.058
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "solyanka",
+    "name": "солянка",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "low",
+    "plate_share": 0.35,
+    "portion_g": 300,
+    "kcal_100g": 60.4,
+    "kcal_portion": 181,
+    "composition": [
+      {
+        "id": "sausage",
+        "share": 0.227
+      },
+      {
+        "id": "ham",
+        "share": 0.303
+      },
+      {
+        "id": "pickles",
+        "share": 0.152
+      },
+      {
+        "id": "olives",
+        "share": 0.091
+      },
+      {
+        "id": "potato",
+        "share": 0.227
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "fish_soup",
+    "name": "уха",
+    "synonyms": [
+      "рыбный суп"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.35,
+    "portion_g": 300,
+    "kcal_100g": 29.3,
+    "kcal_portion": 88,
+    "composition": [
+      {
+        "id": "fish",
+        "share": 0.597
+      },
+      {
+        "id": "potato",
+        "share": 0.286
+      },
+      {
+        "id": "carrot",
+        "share": 0.083
+      },
+      {
+        "id": "onion",
+        "share": 0.034
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "okroshka",
+    "name": "окрошка",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "low",
+    "plate_share": 0.35,
+    "portion_g": 300,
+    "kcal_100g": 61.7,
+    "kcal_portion": 185,
+    "composition": [
+      {
+        "id": "potato",
+        "share": 0.325
+      },
+      {
+        "id": "cucumber",
+        "share": 0.173
+      },
+      {
+        "id": "egg",
+        "share": 0.242
+      },
+      {
+        "id": "bologna",
+        "share": 0.173
+      },
+      {
+        "id": "sour_cream",
+        "share": 0.087
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "lentil_soup",
+    "name": "чечевичный суп",
+    "synonyms": [
+      "суп из чечевицы"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.4,
+    "portion_g": 300,
+    "kcal_100g": 60.4,
+    "kcal_portion": 181,
+    "composition": [
+      {
+        "id": "lentils",
+        "share": 0.82
+      },
+      {
+        "id": "carrot",
+        "share": 0.121
+      },
+      {
+        "id": "onion",
+        "share": 0.059
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "mushroom_soup",
+    "name": "грибной суп",
+    "synonyms": [
+      "суп-пюре грибной"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.35,
+    "portion_g": 300,
+    "kcal_100g": 23.9,
+    "kcal_portion": 72,
+    "composition": [
+      {
+        "id": "mushrooms",
+        "share": 0.588
+      },
+      {
+        "id": "potato",
+        "share": 0.294
+      },
+      {
+        "id": "onion",
+        "share": 0.059
+      },
+      {
+        "id": "sour_cream",
+        "share": 0.059
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "plov",
+    "name": "плов",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.5,
+    "portion_g": 300,
+    "kcal_100g": 200.4,
+    "kcal_portion": 601,
+    "composition": [
+      {
+        "id": "white_rice",
+        "share": 0.528
+      },
+      {
+        "id": "beef",
+        "share": 0.349
+      },
+      {
+        "id": "carrot",
+        "share": 0.1
+      },
+      {
+        "id": "onion",
+        "share": 0.023
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "chicken_plov",
+    "name": "плов с курицей",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.5,
+    "portion_g": 300,
+    "kcal_100g": 192,
+    "kcal_portion": 576,
+    "composition": [
+      {
+        "id": "white_rice",
+        "share": 0.525
+      },
+      {
+        "id": "chicken",
+        "share": 0.379
+      },
+      {
+        "id": "carrot",
+        "share": 0.096
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "navy_pasta",
+    "name": "макароны по-флотски",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.5,
+    "portion_g": 300,
+    "kcal_100g": 179.7,
+    "kcal_portion": 539,
+    "composition": [
+      {
+        "id": "pasta",
+        "share": 0.589
+      },
+      {
+        "id": "ground_beef",
+        "share": 0.391
+      },
+      {
+        "id": "onion",
+        "share": 0.02
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "bolognese",
+    "name": "паста болоньезе",
+    "synonyms": [
+      "болоньезе",
+      "спагетти болоньезе"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.5,
+    "portion_g": 300,
+    "kcal_100g": 154.1,
+    "kcal_portion": 462,
+    "composition": [
+      {
+        "id": "pasta",
+        "share": 0.547
+      },
+      {
+        "id": "ground_beef",
+        "share": 0.357
+      },
+      {
+        "id": "tomato",
+        "share": 0.075
+      },
+      {
+        "id": "onion",
+        "share": 0.021
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "lasagna",
+    "name": "лазанья",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "low",
+    "plate_share": 0.4,
+    "portion_g": 250,
+    "kcal_100g": 178.9,
+    "kcal_portion": 447,
+    "composition": [
+      {
+        "id": "pasta",
+        "share": 0.377
+      },
+      {
+        "id": "ground_beef",
+        "share": 0.387
+      },
+      {
+        "id": "cheese",
+        "share": 0.116
+      },
+      {
+        "id": "tomato",
+        "share": 0.081
+      },
+      {
+        "id": "milk_product",
+        "share": 0.039
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "pizza",
+    "name": "пицца",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "low",
+    "plate_share": 0.1,
+    "portion_g": 110,
+    "kcal_100g": 258.3,
+    "kcal_portion": 284,
+    "countable": true,
+    "composition": [
+      {
+        "id": "white_bread",
+        "share": 0.646
+      },
+      {
+        "id": "cheese",
+        "share": 0.194
+      },
+      {
+        "id": "tomato",
+        "share": 0.082
+      },
+      {
+        "id": "salami",
+        "share": 0.078
+      }
+    ],
+    "flags": [
+      "processed"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "dumplings",
+    "name": "пельмени",
+    "synonyms": [
+      "пельменей"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.4,
+    "portion_g": 250,
+    "kcal_100g": 290.3,
+    "kcal_portion": 726,
+    "composition": [
+      {
+        "id": "flour",
+        "share": 0.3
+      },
+      {
+        "id": "ground_beef",
+        "share": 0.333
+      },
+      {
+        "id": "pork",
+        "share": 0.347
+      },
+      {
+        "id": "onion",
+        "share": 0.02
+      }
+    ],
+    "flags": [
+      "processed"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "vareniki",
+    "name": "вареники",
+    "synonyms": [
+      "вареники с картошкой"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.4,
+    "portion_g": 250,
+    "kcal_100g": 254.3,
+    "kcal_portion": 636,
+    "composition": [
+      {
+        "id": "flour",
+        "share": 0.486
+      },
+      {
+        "id": "potato",
+        "share": 0.485
+      },
+      {
+        "id": "onion",
+        "share": 0.029
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "vareniki_cottage",
+    "name": "вареники с творогом",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.4,
+    "portion_g": 250,
+    "kcal_100g": 237.8,
+    "kcal_portion": 594,
+    "composition": [
+      {
+        "id": "flour",
+        "share": 0.455
+      },
+      {
+        "id": "cottage_cheese",
+        "share": 0.545
+      }
+    ],
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "golubtsy",
+    "name": "голубцы",
+    "synonyms": [
+      "голубец"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.45,
+    "portion_g": 300,
+    "kcal_100g": 108.7,
+    "kcal_portion": 326,
+    "composition": [
+      {
+        "id": "cabbage",
+        "share": 0.458
+      },
+      {
+        "id": "ground_beef",
+        "share": 0.367
+      },
+      {
+        "id": "white_rice",
+        "share": 0.127
+      },
+      {
+        "id": "carrot",
+        "share": 0.027
+      },
+      {
+        "id": "tomato",
+        "share": 0.021
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "stuffed_pepper",
+    "name": "фаршированный перец",
+    "synonyms": [
+      "фаршированные перцы"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.45,
+    "portion_g": 300,
+    "kcal_100g": 108,
+    "kcal_portion": 324,
+    "composition": [
+      {
+        "id": "bell_pepper",
+        "share": 0.255
+      },
+      {
+        "id": "ground_beef",
+        "share": 0.509
+      },
+      {
+        "id": "white_rice",
+        "share": 0.177
+      },
+      {
+        "id": "tomato",
+        "share": 0.059
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "homemade_cutlet",
+    "name": "домашняя котлета",
+    "synonyms": [
+      "домашние котлеты",
+      "котлета домашняя"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.1,
+    "portion_g": 80,
+    "kcal_100g": 221.1,
+    "kcal_portion": 177,
+    "countable": true,
+    "composition": [
+      {
+        "id": "ground_beef",
+        "share": 0.793
+      },
+      {
+        "id": "white_bread",
+        "share": 0.094
+      },
+      {
+        "id": "egg",
+        "share": 0.079
+      },
+      {
+        "id": "onion",
+        "share": 0.034
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "chicken_cutlet_home",
+    "name": "куриная котлета домашняя",
+    "synonyms": [
+      "домашние куриные котлеты"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.1,
+    "portion_g": 80,
+    "kcal_100g": 167.9,
+    "kcal_portion": 134,
+    "countable": true,
+    "composition": [
+      {
+        "id": "chicken_breast",
+        "share": 0.822
+      },
+      {
+        "id": "white_bread",
+        "share": 0.088
+      },
+      {
+        "id": "egg",
+        "share": 0.074
+      },
+      {
+        "id": "onion",
+        "share": 0.016
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "draniki",
+    "name": "драники",
+    "synonyms": [
+      "драник",
+      "деруны"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.06,
+    "portion_g": 60,
+    "kcal_100g": 186.6,
+    "kcal_portion": 112,
+    "countable": true,
+    "composition": [
+      {
+        "id": "potato",
+        "share": 0.832
+      },
+      {
+        "id": "egg",
+        "share": 0.124
+      },
+      {
+        "id": "flour",
+        "share": 0.044
+      }
+    ],
+    "flags": [
+      "fried"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "mashed_cutlet",
+    "name": "пюре с котлетой",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "low",
+    "plate_share": 0.5,
+    "portion_g": 350,
+    "kcal_100g": 156.2,
+    "kcal_portion": 547,
+    "composition": [
+      {
+        "id": "mashed_potato",
+        "share": 0.6
+      },
+      {
+        "id": "homemade_cutlet",
+        "share": 0.4
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "stew",
+    "name": "жаркое",
+    "synonyms": [
+      "тушёное мясо с картошкой"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.45,
+    "portion_g": 300,
+    "kcal_100g": 128.2,
+    "kcal_portion": 385,
+    "composition": [
+      {
+        "id": "potato",
+        "share": 0.447
+      },
+      {
+        "id": "beef",
+        "share": 0.447
+      },
+      {
+        "id": "carrot",
+        "share": 0.063
+      },
+      {
+        "id": "onion",
+        "share": 0.043
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "veg_stew",
+    "name": "овощное рагу",
+    "synonyms": [
+      "рагу"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.45,
+    "portion_g": 300,
+    "kcal_100g": 110.6,
+    "kcal_portion": 332,
+    "composition": [
+      {
+        "id": "zucchini",
+        "share": 0.399
+      },
+      {
+        "id": "eggplant",
+        "share": 0.32
+      },
+      {
+        "id": "bell_pepper",
+        "share": 0.096
+      },
+      {
+        "id": "tomato",
+        "share": 0.101
+      },
+      {
+        "id": "carrot",
+        "share": 0.084
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "grilled_veg",
+    "name": "овощи гриль",
+    "synonyms": [
+      "овощи на гриле",
+      "запечённые овощи"
+    ],
+    "kind": "dish",
+    "confidence": "high",
+    "plate_share": 0.3,
+    "portion_g": 200,
+    "kcal_100g": 110.2,
+    "kcal_portion": 220,
+    "composition": [
+      {
+        "id": "zucchini",
+        "share": 0.441
+      },
+      {
+        "id": "eggplant",
+        "share": 0.378
+      },
+      {
+        "id": "bell_pepper",
+        "share": 0.181
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "ratatouille",
+    "name": "рататуй",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.35,
+    "portion_g": 250,
+    "kcal_100g": 66.3,
+    "kcal_portion": 166,
+    "composition": [
+      {
+        "id": "zucchini",
+        "share": 0.36
+      },
+      {
+        "id": "eggplant",
+        "share": 0.431
+      },
+      {
+        "id": "tomato",
+        "share": 0.151
+      },
+      {
+        "id": "bell_pepper",
+        "share": 0.058
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "lobio",
+    "name": "лобио",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.3,
+    "portion_g": 200,
+    "kcal_100g": 182.5,
+    "kcal_portion": 365,
+    "composition": [
+      {
+        "id": "kidney_beans",
+        "share": 0.903
+      },
+      {
+        "id": "onion",
+        "share": 0.041
+      },
+      {
+        "id": "walnuts",
+        "share": 0.056
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "goulash",
+    "name": "гуляш",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.3,
+    "portion_g": 250,
+    "kcal_100g": 205.9,
+    "kcal_portion": 515,
+    "composition": [
+      {
+        "id": "beef",
+        "share": 0.874
+      },
+      {
+        "id": "onion",
+        "share": 0.054
+      },
+      {
+        "id": "tomato",
+        "share": 0.042
+      },
+      {
+        "id": "flour",
+        "share": 0.03
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "stroganoff",
+    "name": "бефстроганов",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.3,
+    "portion_g": 250,
+    "kcal_100g": 223.5,
+    "kcal_portion": 559,
+    "composition": [
+      {
+        "id": "beef",
+        "share": 0.849
+      },
+      {
+        "id": "sour_cream",
+        "share": 0.116
+      },
+      {
+        "id": "onion",
+        "share": 0.035
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "shashlik",
+    "name": "шашлык",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.3,
+    "portion_g": 200,
+    "kcal_100g": 227.2,
+    "kcal_portion": 454,
+    "composition": [
+      {
+        "id": "pork",
+        "share": 0.969
+      },
+      {
+        "id": "onion",
+        "share": 0.031
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "chicken_shashlik",
+    "name": "шашлык из курицы",
+    "synonyms": [
+      "куриный шашлык"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.3,
+    "portion_g": 200,
+    "kcal_100g": 165.1,
+    "kcal_portion": 330,
+    "composition": [
+      {
+        "id": "chicken_thigh",
+        "share": 0.969
+      },
+      {
+        "id": "onion",
+        "share": 0.031
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "baked_fish_veg",
+    "name": "рыба с овощами",
+    "synonyms": [
+      "рыба запечённая с овощами"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.5,
+    "portion_g": 300,
+    "kcal_100g": 105.4,
+    "kcal_portion": 316,
+    "composition": [
+      {
+        "id": "fish",
+        "share": 0.7
+      },
+      {
+        "id": "zucchini",
+        "share": 0.186
+      },
+      {
+        "id": "bell_pepper",
+        "share": 0.067
+      },
+      {
+        "id": "tomato",
+        "share": 0.047
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "chicken_rice",
+    "name": "курица с рисом",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.5,
+    "portion_g": 300,
+    "kcal_100g": 157,
+    "kcal_portion": 471,
+    "composition": [
+      {
+        "id": "chicken",
+        "share": 0.551
+      },
+      {
+        "id": "white_rice",
+        "share": 0.449
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "buckwheat_mushrooms",
+    "name": "гречка с грибами",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.35,
+    "portion_g": 250,
+    "kcal_100g": 115.6,
+    "kcal_portion": 289,
+    "composition": [
+      {
+        "id": "buckwheat",
+        "share": 0.722
+      },
+      {
+        "id": "mushrooms",
+        "share": 0.278
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "sushi",
+    "name": "роллы",
+    "synonyms": [
+      "суши",
+      "ролл"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.4,
+    "portion_g": 250,
+    "kcal_100g": 146.2,
+    "kcal_portion": 366,
+    "composition": [
+      {
+        "id": "white_rice",
+        "share": 0.585
+      },
+      {
+        "id": "salmon",
+        "share": 0.293
+      },
+      {
+        "id": "cucumber",
+        "share": 0.047
+      },
+      {
+        "id": "avocado",
+        "share": 0.04
+      },
+      {
+        "id": "cream_cheese",
+        "share": 0.035
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "poke",
+    "name": "поке",
+    "synonyms": [
+      "боул"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.5,
+    "portion_g": 300,
+    "kcal_100g": 135.8,
+    "kcal_portion": 407,
+    "composition": [
+      {
+        "id": "white_rice",
+        "share": 0.395
+      },
+      {
+        "id": "salmon",
+        "share": 0.37
+      },
+      {
+        "id": "avocado",
+        "share": 0.081
+      },
+      {
+        "id": "cucumber",
+        "share": 0.047
+      },
+      {
+        "id": "edamame",
+        "share": 0.107
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "shawarma",
+    "name": "шаурма",
+    "synonyms": [
+      "шаверма"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.3,
+    "portion_g": 300,
+    "kcal_100g": 222.6,
+    "kcal_portion": 668,
+    "countable": true,
+    "composition": [
+      {
+        "id": "lavash",
+        "share": 0.297
+      },
+      {
+        "id": "chicken",
+        "share": 0.433
+      },
+      {
+        "id": "cabbage",
+        "share": 0.149
+      },
+      {
+        "id": "tomato",
+        "share": 0.042
+      },
+      {
+        "id": "mayo",
+        "share": 0.079
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "burger",
+    "name": "бургер",
+    "synonyms": [
+      "гамбургер"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.25,
+    "portion_g": 220,
+    "kcal_100g": 235.4,
+    "kcal_portion": 518,
+    "countable": true,
+    "composition": [
+      {
+        "id": "white_bread",
+        "share": 0.36
+      },
+      {
+        "id": "ground_beef",
+        "share": 0.494
+      },
+      {
+        "id": "cheese",
+        "share": 0.062
+      },
+      {
+        "id": "lettuce",
+        "share": 0.062
+      },
+      {
+        "id": "tomato",
+        "share": 0.022
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "cucumber_tomato_salad",
+    "name": "салат из огурцов и помидоров",
+    "synonyms": [
+      "овощной салат",
+      "салат из помидоров и огурцов"
+    ],
+    "kind": "dish",
+    "confidence": "high",
+    "plate_share": 0.3,
+    "portion_g": 200,
+    "kcal_100g": 103.3,
+    "kcal_portion": 207,
+    "composition": [
+      {
+        "id": "cucumber",
+        "share": 0.488
+      },
+      {
+        "id": "tomato",
+        "share": 0.512
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "cabbage_salad",
+    "name": "салат из капусты",
+    "synonyms": [
+      "капустный салат"
+    ],
+    "kind": "dish",
+    "confidence": "high",
+    "plate_share": 0.3,
+    "portion_g": 200,
+    "kcal_100g": 69.6,
+    "kcal_portion": 139,
+    "composition": [
+      {
+        "id": "cabbage",
+        "share": 0.942
+      },
+      {
+        "id": "carrot",
+        "share": 0.058
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "greek_salad",
+    "name": "греческий салат",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "high",
+    "plate_share": 0.3,
+    "portion_g": 200,
+    "kcal_100g": 124,
+    "kcal_portion": 248,
+    "composition": [
+      {
+        "id": "cucumber",
+        "share": 0.236
+      },
+      {
+        "id": "tomato",
+        "share": 0.297
+      },
+      {
+        "id": "bell_pepper",
+        "share": 0.142
+      },
+      {
+        "id": "feta",
+        "share": 0.212
+      },
+      {
+        "id": "olives",
+        "share": 0.113
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "caesar",
+    "name": "цезарь",
+    "synonyms": [
+      "салат цезарь"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.3,
+    "portion_g": 200,
+    "kcal_100g": 203.7,
+    "kcal_portion": 407,
+    "composition": [
+      {
+        "id": "lettuce",
+        "share": 0.43
+      },
+      {
+        "id": "chicken_breast",
+        "share": 0.336
+      },
+      {
+        "id": "white_bread",
+        "share": 0.09
+      },
+      {
+        "id": "parmesan",
+        "share": 0.036
+      },
+      {
+        "id": "mayo",
+        "share": 0.108
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "vinegret",
+    "name": "винегрет",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.3,
+    "portion_g": 200,
+    "kcal_100g": 90.4,
+    "kcal_portion": 181,
+    "composition": [
+      {
+        "id": "beet",
+        "share": 0.463
+      },
+      {
+        "id": "potato",
+        "share": 0.248
+      },
+      {
+        "id": "carrot",
+        "share": 0.104
+      },
+      {
+        "id": "pickles",
+        "share": 0.066
+      },
+      {
+        "id": "sauerkraut",
+        "share": 0.119
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "olivier",
+    "name": "оливье",
+    "synonyms": [
+      "салат оливье"
+    ],
+    "kind": "dish",
+    "confidence": "high",
+    "plate_share": 0.3,
+    "portion_g": 200,
+    "kcal_100g": 183.9,
+    "kcal_portion": 368,
+    "composition": [
+      {
+        "id": "potato",
+        "share": 0.353
+      },
+      {
+        "id": "bologna",
+        "share": 0.162
+      },
+      {
+        "id": "egg",
+        "share": 0.226
+      },
+      {
+        "id": "peas",
+        "share": 0.151
+      },
+      {
+        "id": "mayo",
+        "share": 0.108
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "herring_coat",
+    "name": "селёдка под шубой",
+    "synonyms": [
+      "шуба",
+      "сельдь под шубой"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.3,
+    "portion_g": 200,
+    "kcal_100g": 182.2,
+    "kcal_portion": 364,
+    "composition": [
+      {
+        "id": "beet",
+        "share": 0.361
+      },
+      {
+        "id": "potato",
+        "share": 0.226
+      },
+      {
+        "id": "carrot",
+        "share": 0.095
+      },
+      {
+        "id": "herring",
+        "share": 0.173
+      },
+      {
+        "id": "mayo",
+        "share": 0.145
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "tuna_salad",
+    "name": "салат с тунцом",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.3,
+    "portion_g": 200,
+    "kcal_100g": 147.8,
+    "kcal_portion": 296,
+    "composition": [
+      {
+        "id": "tuna",
+        "share": 0.448
+      },
+      {
+        "id": "lettuce",
+        "share": 0.341
+      },
+      {
+        "id": "cucumber",
+        "share": 0.068
+      },
+      {
+        "id": "egg",
+        "share": 0.143
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "crab_salad",
+    "name": "крабовый салат",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.3,
+    "portion_g": 200,
+    "kcal_100g": 169.7,
+    "kcal_portion": 339,
+    "composition": [
+      {
+        "id": "crab_sticks",
+        "share": 0.352
+      },
+      {
+        "id": "white_rice",
+        "share": 0.209
+      },
+      {
+        "id": "corn",
+        "share": 0.181
+      },
+      {
+        "id": "egg",
+        "share": 0.158
+      },
+      {
+        "id": "mayo",
+        "share": 0.1
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "beet_garlic_salad",
+    "name": "свёкла с чесноком",
+    "synonyms": [
+      "салат из свёклы с чесноком"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.25,
+    "portion_g": 150,
+    "kcal_100g": 144.6,
+    "kcal_portion": 217,
+    "composition": [
+      {
+        "id": "beet",
+        "share": 0.87
+      },
+      {
+        "id": "mayo",
+        "share": 0.13
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "beet_arugula_salad",
+    "name": "салат со свёклой и рукколой",
+    "synonyms": [
+      "салат из запечённой свёклы"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.3,
+    "portion_g": 200,
+    "kcal_100g": 241.6,
+    "kcal_portion": 483,
+    "composition": [
+      {
+        "id": "beet",
+        "share": 0.442
+      },
+      {
+        "id": "arugula",
+        "share": 0.294
+      },
+      {
+        "id": "cream_cheese",
+        "share": 0.088
+      },
+      {
+        "id": "walnuts",
+        "share": 0.098
+      },
+      {
+        "id": "pumpkin_seeds",
+        "share": 0.078
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "pirozhok",
+    "name": "пирожок",
+    "synonyms": [
+      "пирожки"
+    ],
+    "kind": "dish",
+    "confidence": "low",
+    "plate_share": 0.05,
+    "portion_g": 70,
+    "kcal_100g": 340.3,
+    "kcal_portion": 238,
+    "countable": true,
+    "composition": [
+      {
+        "id": "flour",
+        "share": 0.524
+      },
+      {
+        "id": "cabbage",
+        "share": 0.476
+      }
+    ],
+    "flags": [
+      "fried"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "charlotte",
+    "name": "шарлотка",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.1,
+    "portion_g": 120,
+    "kcal_100g": 211.3,
+    "kcal_portion": 254,
+    "composition": [
+      {
+        "id": "flour",
+        "share": 0.33
+      },
+      {
+        "id": "apple",
+        "share": 0.439
+      },
+      {
+        "id": "egg",
+        "share": 0.231
+      }
+    ],
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "cheesecake",
+    "name": "чизкейк",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.1,
+    "portion_g": 120,
+    "kcal_100g": 363.5,
+    "kcal_portion": 436,
+    "composition": [
+      {
+        "id": "cream_cheese",
+        "share": 0.585
+      },
+      {
+        "id": "cookie",
+        "share": 0.266
+      },
+      {
+        "id": "egg",
+        "share": 0.149
+      }
+    ],
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "kolduny",
+    "name": "колдуны",
+    "synonyms": [
+      "колдун"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.12,
+    "portion_g": 100,
+    "kcal_100g": 178.6,
+    "kcal_portion": 179,
+    "countable": true,
+    "composition": [
+      {
+        "id": "potato",
+        "share": 0.528
+      },
+      {
+        "id": "ground_beef",
+        "share": 0.423
+      },
+      {
+        "id": "egg",
+        "share": 0.049
+      }
+    ],
+    "flags": [
+      "fried"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "machanka",
+    "name": "мачанка",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "low",
+    "plate_share": 0.3,
+    "portion_g": 250,
+    "kcal_100g": 213.7,
+    "kcal_portion": 534,
+    "composition": [
+      {
+        "id": "pork",
+        "share": 0.579
+      },
+      {
+        "id": "sausage",
+        "share": 0.119
+      },
+      {
+        "id": "sour_cream",
+        "share": 0.238
+      },
+      {
+        "id": "flour",
+        "share": 0.04
+      },
+      {
+        "id": "onion",
+        "share": 0.024
+      }
+    ],
+    "flags": [
+      "processed"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "babka",
+    "name": "картофельная бабка",
+    "synonyms": [
+      "бабка"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.35,
+    "portion_g": 250,
+    "kcal_100g": 149.6,
+    "kcal_portion": 374,
+    "composition": [
+      {
+        "id": "potato",
+        "share": 0.665
+      },
+      {
+        "id": "bacon",
+        "share": 0.101
+      },
+      {
+        "id": "pork",
+        "share": 0.158
+      },
+      {
+        "id": "onion",
+        "share": 0.023
+      },
+      {
+        "id": "egg",
+        "share": 0.053
+      }
+    ],
+    "flags": [
+      "processed"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "klyotski_soup",
+    "name": "суп с клёцками",
+    "synonyms": [
+      "клёцки",
+      "клецки"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.35,
+    "portion_g": 300,
+    "kcal_100g": 64.3,
+    "kcal_portion": 193,
+    "composition": [
+      {
+        "id": "flour",
+        "share": 0.226
+      },
+      {
+        "id": "egg",
+        "share": 0.158
+      },
+      {
+        "id": "potato",
+        "share": 0.282
+      },
+      {
+        "id": "carrot",
+        "share": 0.099
+      },
+      {
+        "id": "chicken",
+        "share": 0.235
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "oladyi",
+    "name": "оладьи",
+    "synonyms": [
+      "оладья",
+      "оладушки"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.04,
+    "portion_g": 40,
+    "kcal_100g": 241.8,
+    "kcal_portion": 97,
+    "countable": true,
+    "composition": [
+      {
+        "id": "flour",
+        "share": 0.741
+      },
+      {
+        "id": "egg",
+        "share": 0.259
+      }
+    ],
+    "flags": [
+      "sweet",
+      "fried"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "zrazy",
+    "name": "зразы",
+    "synonyms": [
+      "зраза"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.12,
+    "portion_g": 120,
+    "kcal_100g": 178.6,
+    "kcal_portion": 214,
+    "countable": true,
+    "composition": [
+      {
+        "id": "potato",
+        "share": 0.528
+      },
+      {
+        "id": "ground_beef",
+        "share": 0.423
+      },
+      {
+        "id": "egg",
+        "share": 0.049
+      }
+    ],
+    "flags": [
+      "fried"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "rassolnik",
+    "name": "рассольник",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.35,
+    "portion_g": 300,
+    "kcal_100g": 35.1,
+    "kcal_portion": 105,
+    "composition": [
+      {
+        "id": "pickles",
+        "share": 0.132
+      },
+      {
+        "id": "barley",
+        "share": 0.276
+      },
+      {
+        "id": "potato",
+        "share": 0.298
+      },
+      {
+        "id": "carrot",
+        "share": 0.087
+      },
+      {
+        "id": "chicken",
+        "share": 0.207
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "kharcho",
+    "name": "харчо",
+    "synonyms": [
+      "суп харчо"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.35,
+    "portion_g": 300,
+    "kcal_100g": 55.4,
+    "kcal_portion": 166,
+    "composition": [
+      {
+        "id": "beef",
+        "share": 0.567
+      },
+      {
+        "id": "white_rice",
+        "share": 0.252
+      },
+      {
+        "id": "tomato",
+        "share": 0.127
+      },
+      {
+        "id": "onion",
+        "share": 0.054
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "chop",
+    "name": "отбивная",
+    "synonyms": [
+      "отбивные"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.25,
+    "portion_g": 150,
+    "kcal_100g": 281,
+    "kcal_portion": 421,
+    "composition": [
+      {
+        "id": "pork",
+        "share": 0.937
+      },
+      {
+        "id": "egg",
+        "share": 0.037
+      },
+      {
+        "id": "flour",
+        "share": 0.026
+      }
+    ],
+    "flags": [
+      "fried"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "schnitzel",
+    "name": "шницель",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.25,
+    "portion_g": 150,
+    "kcal_100g": 286.9,
+    "kcal_portion": 430,
+    "composition": [
+      {
+        "id": "pork",
+        "share": 0.848
+      },
+      {
+        "id": "white_bread",
+        "share": 0.091
+      },
+      {
+        "id": "egg",
+        "share": 0.061
+      }
+    ],
+    "flags": [
+      "fried"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "kiev_cutlet",
+    "name": "котлета по-киевски",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.2,
+    "portion_g": 160,
+    "kcal_100g": 298.4,
+    "kcal_portion": 477,
+    "countable": true,
+    "composition": [
+      {
+        "id": "chicken_breast",
+        "share": 0.796
+      },
+      {
+        "id": "white_bread",
+        "share": 0.159
+      },
+      {
+        "id": "egg",
+        "share": 0.045
+      }
+    ],
+    "flags": [
+      "fried"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "fried_fish",
+    "name": "жареная рыба",
+    "synonyms": [
+      "рыба жареная"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.25,
+    "portion_g": 150,
+    "kcal_100g": 208.8,
+    "kcal_portion": 313,
+    "composition": [
+      {
+        "id": "fish",
+        "share": 0.943
+      },
+      {
+        "id": "flour",
+        "share": 0.057
+      }
+    ],
+    "flags": [
+      "fried"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "zucchini_caviar",
+    "name": "кабачковая икра",
+    "synonyms": [
+      "икра кабачковая"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.12,
+    "portion_g": 100,
+    "kcal_100g": 85,
+    "kcal_portion": 85,
+    "composition": [
+      {
+        "id": "zucchini",
+        "share": 0.861
+      },
+      {
+        "id": "carrot",
+        "share": 0.077
+      },
+      {
+        "id": "onion",
+        "share": 0.027
+      },
+      {
+        "id": "tomato_paste",
+        "share": 0.035
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "eggplant_caviar",
+    "name": "баклажанная икра",
+    "synonyms": [
+      "икра баклажанная"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.12,
+    "portion_g": 100,
+    "kcal_100g": 92.3,
+    "kcal_portion": 92,
+    "composition": [
+      {
+        "id": "eggplant",
+        "share": 0.884
+      },
+      {
+        "id": "tomato",
+        "share": 0.053
+      },
+      {
+        "id": "bell_pepper",
+        "share": 0.04
+      },
+      {
+        "id": "onion",
+        "share": 0.023
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "grenki",
+    "name": "гренки",
+    "synonyms": [
+      "гренка"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.04,
+    "portion_g": 40,
+    "kcal_100g": 264.2,
+    "kcal_portion": 106,
+    "countable": true,
+    "composition": [
+      {
+        "id": "white_bread",
+        "share": 0.868
+      },
+      {
+        "id": "egg",
+        "share": 0.097
+      },
+      {
+        "id": "milk_product",
+        "share": 0.035
+      }
+    ],
+    "flags": [
+      "fried"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "pie",
+    "name": "пирог",
+    "synonyms": [
+      "пирог с яблоками",
+      "кусок пирога"
+    ],
+    "kind": "dish",
+    "confidence": "low",
+    "plate_share": 0.1,
+    "portion_g": 120,
+    "kcal_100g": 271.5,
+    "kcal_portion": 326,
+    "composition": [
+      {
+        "id": "flour",
+        "share": 0.416
+      },
+      {
+        "id": "apple",
+        "share": 0.417
+      },
+      {
+        "id": "egg",
+        "share": 0.167
+      }
+    ],
+    "flags": [
+      "sweet"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "baked_apple",
+    "name": "печёное яблоко",
+    "synonyms": [
+      "запечённое яблоко"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.15,
+    "portion_g": 150,
+    "kcal_100g": 94.7,
+    "kcal_portion": 142,
+    "countable": true,
+    "composition": [
+      {
+        "id": "apple",
+        "share": 0.915
+      },
+      {
+        "id": "walnuts",
+        "share": 0.085
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "lecho",
+    "name": "лечо",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.2,
+    "portion_g": 150,
+    "kcal_100g": 67.2,
+    "kcal_portion": 101,
+    "composition": [
+      {
+        "id": "bell_pepper",
+        "share": 0.625
+      },
+      {
+        "id": "tomato",
+        "share": 0.328
+      },
+      {
+        "id": "onion",
+        "share": 0.047
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "seaweed_salad",
+    "name": "салат из морской капусты",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.12,
+    "portion_g": 100,
+    "kcal_100g": 127,
+    "kcal_portion": 127,
+    "composition": [
+      {
+        "id": "seaweed",
+        "share": 0.971
+      },
+      {
+        "id": "onion",
+        "share": 0.029
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "mimosa",
+    "name": "мимоза",
+    "synonyms": [
+      "салат мимоза"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.3,
+    "portion_g": 200,
+    "kcal_100g": 193.3,
+    "kcal_portion": 387,
+    "composition": [
+      {
+        "id": "pink_salmon",
+        "share": 0.304
+      },
+      {
+        "id": "potato",
+        "share": 0.228
+      },
+      {
+        "id": "carrot",
+        "share": 0.096
+      },
+      {
+        "id": "egg",
+        "share": 0.204
+      },
+      {
+        "id": "mayo",
+        "share": 0.146
+      },
+      {
+        "id": "onion",
+        "share": 0.022
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "beet_prune_salad",
+    "name": "свёкла с черносливом",
+    "synonyms": [
+      "салат из свёклы с черносливом"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.2,
+    "portion_g": 150,
+    "kcal_100g": 188.2,
+    "kcal_portion": 282,
+    "composition": [
+      {
+        "id": "beet",
+        "share": 0.745
+      },
+      {
+        "id": "prunes",
+        "share": 0.064
+      },
+      {
+        "id": "walnuts",
+        "share": 0.106
+      },
+      {
+        "id": "mayo",
+        "share": 0.085
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "korean_carrot",
+    "name": "морковь по-корейски",
+    "synonyms": [
+      "морковча"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.12,
+    "portion_g": 100,
+    "kcal_100g": 137.8,
+    "kcal_portion": 138,
+    "composition": [
+      {
+        "id": "carrot",
+        "share": 1
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "chicken_potato_bake",
+    "name": "курица с картошкой",
+    "synonyms": [
+      "запечённая курица с картошкой"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.5,
+    "portion_g": 350,
+    "kcal_100g": 172.7,
+    "kcal_portion": 604,
+    "composition": [
+      {
+        "id": "chicken",
+        "share": 0.6
+      },
+      {
+        "id": "potato",
+        "share": 0.4
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "buckwheat_merchant",
+    "name": "гречка по-купечески",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.45,
+    "portion_g": 300,
+    "kcal_100g": 140.2,
+    "kcal_portion": 420,
+    "composition": [
+      {
+        "id": "buckwheat",
+        "share": 0.573
+      },
+      {
+        "id": "pork",
+        "share": 0.358
+      },
+      {
+        "id": "carrot",
+        "share": 0.048
+      },
+      {
+        "id": "onion",
+        "share": 0.021
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "rice_veg",
+    "name": "рис с овощами",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.35,
+    "portion_g": 250,
+    "kcal_100g": 148.2,
+    "kcal_portion": 371,
+    "composition": [
+      {
+        "id": "white_rice",
+        "share": 0.644
+      },
+      {
+        "id": "mixed_veg",
+        "share": 0.356
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "mac_cheese",
+    "name": "макароны с сыром",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.35,
+    "portion_g": 250,
+    "kcal_100g": 215.7,
+    "kcal_portion": 539,
+    "composition": [
+      {
+        "id": "pasta",
+        "share": 0.881
+      },
+      {
+        "id": "cheese",
+        "share": 0.119
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "carbonara",
+    "name": "карбонара",
+    "synonyms": [
+      "паста карбонара"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.45,
+    "portion_g": 300,
+    "kcal_100g": 241.5,
+    "kcal_portion": 724,
+    "composition": [
+      {
+        "id": "pasta",
+        "share": 0.638
+      },
+      {
+        "id": "bacon",
+        "share": 0.153
+      },
+      {
+        "id": "egg",
+        "share": 0.107
+      },
+      {
+        "id": "parmesan",
+        "share": 0.102
+      }
+    ],
+    "flags": [
+      "processed"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "bigos",
+    "name": "бигус",
+    "synonyms": [
+      "тушёная капуста с мясом"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.45,
+    "portion_g": 300,
+    "kcal_100g": 141.2,
+    "kcal_portion": 424,
+    "composition": [
+      {
+        "id": "cabbage",
+        "share": 0.644
+      },
+      {
+        "id": "pork",
+        "share": 0.269
+      },
+      {
+        "id": "sausage",
+        "share": 0.064
+      },
+      {
+        "id": "tomato",
+        "share": 0.023
+      }
+    ],
+    "flags": [
+      "processed"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "cheese_soup",
+    "name": "сырный суп",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.35,
+    "portion_g": 300,
+    "kcal_100g": 74.1,
+    "kcal_portion": 222,
+    "composition": [
+      {
+        "id": "processed_cheese",
+        "share": 0.232
+      },
+      {
+        "id": "potato",
+        "share": 0.362
+      },
+      {
+        "id": "chicken",
+        "share": 0.322
+      },
+      {
+        "id": "carrot",
+        "share": 0.084
+      }
+    ],
+    "flags": [
+      "processed"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "broth",
+    "name": "бульон",
+    "synonyms": [
+      "куриный бульон"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.1,
+    "portion_g": 300,
+    "kcal_100g": 19,
+    "kcal_portion": 57,
+    "composition": [
+      {
+        "id": "chicken",
+        "share": 1
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "kholodnik",
+    "name": "холодник",
+    "synonyms": [
+      "свекольник"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.35,
+    "portion_g": 300,
+    "kcal_100g": 50.9,
+    "kcal_portion": 153,
+    "composition": [
+      {
+        "id": "beet",
+        "share": 0.495
+      },
+      {
+        "id": "cucumber",
+        "share": 0.159
+      },
+      {
+        "id": "egg",
+        "share": 0.222
+      },
+      {
+        "id": "potato",
+        "share": 0.124
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "broccoli_soup",
+    "name": "суп-пюре из брокколи",
+    "synonyms": [
+      "крем-суп из брокколи"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.35,
+    "portion_g": 300,
+    "kcal_100g": 36,
+    "kcal_portion": 108,
+    "composition": [
+      {
+        "id": "broccoli",
+        "share": 0.826
+      },
+      {
+        "id": "potato",
+        "share": 0.124
+      },
+      {
+        "id": "sour_cream",
+        "share": 0.05
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "cottage_sour_cream",
+    "name": "творог со сметаной",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "high",
+    "plate_share": 0.25,
+    "portion_g": 200,
+    "kcal_100g": 113.9,
+    "kcal_portion": 228,
+    "composition": [
+      {
+        "id": "cottage_cheese",
+        "share": 0.877
+      },
+      {
+        "id": "sour_cream",
+        "share": 0.123
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "meat_pancakes",
+    "name": "блины с мясом",
+    "synonyms": [
+      "блинчики с мясом"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.1,
+    "portion_g": 90,
+    "kcal_100g": 237.4,
+    "kcal_portion": 214,
+    "countable": true,
+    "composition": [
+      {
+        "id": "pancake",
+        "share": 0.478
+      },
+      {
+        "id": "ground_beef",
+        "share": 0.522
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "khachapuri",
+    "name": "хачапури",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.3,
+    "portion_g": 200,
+    "kcal_100g": 375.6,
+    "kcal_portion": 751,
+    "composition": [
+      {
+        "id": "flour",
+        "share": 0.479
+      },
+      {
+        "id": "cheese",
+        "share": 0.372
+      },
+      {
+        "id": "egg",
+        "share": 0.149
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "chebureki",
+    "name": "чебурек",
+    "synonyms": [
+      "чебуреки",
+      "беляш",
+      "беляши"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.15,
+    "portion_g": 150,
+    "kcal_100g": 385.9,
+    "kcal_portion": 579,
+    "countable": true,
+    "composition": [
+      {
+        "id": "flour",
+        "share": 0.381
+      },
+      {
+        "id": "ground_beef",
+        "share": 0.594
+      },
+      {
+        "id": "onion",
+        "share": 0.025
+      }
+    ],
+    "flags": [
+      "fried"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "hot_dog",
+    "name": "хот-дог",
+    "synonyms": [
+      "хотдог"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.15,
+    "portion_g": 150,
+    "kcal_100g": 267.1,
+    "kcal_portion": 401,
+    "countable": true,
+    "composition": [
+      {
+        "id": "white_bread",
+        "share": 0.676
+      },
+      {
+        "id": "sausage",
+        "share": 0.324
+      }
+    ],
+    "flags": [
+      "processed"
+    ],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "lazy_golubtsy",
+    "name": "ленивые голубцы",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.45,
+    "portion_g": 300,
+    "kcal_100g": 113.6,
+    "kcal_portion": 341,
+    "composition": [
+      {
+        "id": "cabbage",
+        "share": 0.37
+      },
+      {
+        "id": "ground_beef",
+        "share": 0.382
+      },
+      {
+        "id": "white_rice",
+        "share": 0.176
+      },
+      {
+        "id": "carrot",
+        "share": 0.028
+      },
+      {
+        "id": "tomato",
+        "share": 0.044
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "chicken_salad",
+    "name": "салат с курицей",
+    "synonyms": [],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.3,
+    "portion_g": 200,
+    "kcal_100g": 154.9,
+    "kcal_portion": 310,
+    "composition": [
+      {
+        "id": "chicken_breast",
+        "share": 0.508
+      },
+      {
+        "id": "lettuce",
+        "share": 0.349
+      },
+      {
+        "id": "cucumber",
+        "share": 0.07
+      },
+      {
+        "id": "tomato",
+        "share": 0.073
+      }
+    ],
+    "flags": [],
+    "recommendable": true,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "fish_cutlet",
+    "name": "рыбная котлета",
+    "synonyms": [
+      "рыбные котлеты"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.1,
+    "portion_g": 80,
+    "kcal_100g": 109.1,
+    "kcal_portion": 87,
+    "countable": true,
+    "composition": [
+      {
+        "id": "pollock",
+        "share": 0.822
+      },
+      {
+        "id": "white_bread",
+        "share": 0.088
+      },
+      {
+        "id": "egg",
+        "share": 0.074
+      },
+      {
+        "id": "onion",
+        "share": 0.016
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  },
+  {
+    "id": "buckwheat_milk",
+    "name": "гречка с молоком",
+    "synonyms": [
+      "гречневая каша с молоком"
+    ],
+    "kind": "dish",
+    "confidence": "medium",
+    "plate_share": 0.25,
+    "portion_g": 250,
+    "kcal_100g": 77.3,
+    "kcal_portion": 193,
+    "composition": [
+      {
+        "id": "buckwheat",
+        "share": 0.838
+      },
+      {
+        "id": "milk_product",
+        "share": 0.162
+      }
+    ],
+    "flags": [],
+    "recommendable": false,
+    "source": "расчёт по рецепту; калорийность ингредиентов — USDA FoodData Central, SR Legacy"
+  }
+]

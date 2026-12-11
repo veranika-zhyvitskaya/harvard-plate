@@ -1,0 +1,28 @@
+id,name,synonyms,fdc_id,fdc_description,kcal_100ml,flags,confidence
+water,вода,воды;стакан воды,174158,"Water, bottled, generic",,,h
+tea,чай,чай без сахара;зелёный чай;чёрный чай,173227,"Beverages, tea, black, brewed, prepared with tap water",,,h
+tea_sugar,чай с сахаром,сладкий чай,,,8,sweet,m
+coffee,кофе,чёрный кофе;американо;эспрессо,171890,"Beverages, coffee, brewed, prepared with tap water",,,h
+coffee_milk,кофе с молоком,,,,10,,m
+cappuccino,капучино,латте;флэт уайт,,,40,,m
+milk,молоко,стакан молока,171267,"Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",,,h
+kefir,кефир,ряженка,170904,"Kefir, lowfat, plain, LIFEWAY",,,m
+orange_juice,апельсиновый сок,сок апельсиновый;фреш,169098,"Orange juice, raw (Includes foods for USDA's Food Distribution Program)",,sweet,h
+apple_juice,яблочный сок,сок;сок яблочный,173933,"Apple juice, canned or bottled, unsweetened, without added ascorbic acid",,sweet,h
+mors,морс,компот,171903,"Cranberry juice cocktail, bottled",,sweet,m
+cola,газировка,кола;лимонад;сладкая газировка,174852,"Beverages, carbonated, cola, regular",,sweet,h
+energy,энергетик,энергетический напиток,171935,"Beverages, Energy Drink, Monster, fortified with vitamins C, B2, B3, B6, B12",,sweet,m
+smoothie,смузи,,,,55,sweet,l
+cocoa,какао,горячий шоколад,171879,"Beverages, chocolate-flavor beverage mix, powder, prepared with whole milk",,sweet,m
+beer,пиво,,168746,"Alcoholic beverage, beer, regular, all",,alcohol,h
+red_wine,красное вино,вино,173190,"Alcoholic beverage, wine, table, red",,alcohol,h
+white_wine,белое вино,,174837,"Alcoholic beverage, wine, table, white",,alcohol,h
+vodka,водка,крепкий алкоголь,174815,"Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",,alcohol,h
+almond_milk,миндальное молоко,растительное молоко,174832,"Beverages, almond milk, unsweetened, shelf stable",,,m
+protein_shake,протеиновый коктейль,протеин,,,45,,l
+kvass,квас,,,,27,sweet,l
+kissel,кисель,,,,55,sweet,l
+tomato_juice,томатный сок,сок томатный,170545,"Tomato juice, canned, without salt added",,,h
+champagne,шампанское,игристое вино;просекко,,,80,alcohol,m
+drinking_yogurt,питьевой йогурт,йогурт питьевой,,,70,sweet,l
+cognac,коньяк,виски;ром,174815,"Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",,alcohol,h
