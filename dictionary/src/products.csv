@@ -212,3 +212,30 @@ syrup,сироп,кленовый сироп,outside,169661,"Syrups, maple",15,,
 nutella,нутелла,шоколадная паста,outside,168000,Chocolate-flavored hazelnut spread,15,,0.01,sweet,0,l
 protein_bar,протеиновый батончик,,protein,173158,"Formulated Bar, SOUTH BEACH protein bar",,50,0.04,processed,0,l
 cereal_bar,батончик мюсли,злаковый батончик,outside,167544,"Snacks, granola bars, soft, uncoated, raisin",,30,0.03,sweet,0,m
+salo,сало,шпик;соленое сало,outside,167811,"Pork, fresh, backfat, raw",20,,0.02,processed,0,m
+seaweed,морская капуста,ламинария,vegetables,168457,"Seaweed, kelp, raw",100,,0.12,,1,m
+falafel,фалафель,,protein,172455,"Falafel, home-prepared",,17,0.04,fried,0,m
+pound_cake,кекс,кексы,outside,172704,"Cake, pound, commercially prepared, butter (includes fresh and frozen)",60,,0.05,sweet,0,m
+donut,пончик,пончики;пышка,outside,174990,"Doughnuts, cake-type, plain (includes unsugared, old-fashioned)",,50,0.05,sweet;fried,0,m
+eclair,эклер,эклеры;заварное пирожное,outside,167534,"Cream puff, eclair, custard or cream filled, iced",,70,0.05,sweet,0,l
+muffin,маффин,маффины,outside,172765,"Muffins, blueberry, commercially prepared (Includes mini-muffins)",,110,0.06,sweet,0,m
+oat_cookie,овсяное печенье,,outside,172725,"Cookies, oatmeal, commercially prepared, regular",,15,0.02,sweet,0,m
+choc_bar,шоколадный батончик,сникерс;батончик,outside,169589,"Candies, MARS SNACKFOOD US, SNICKERS Bar",,50,0.04,sweet,0,m
+cream,сливки,,outside,170857,"Cream, fluid, light (coffee cream or table cream)",20,,0,,0,h
+tomato_paste,томатная паста,,vegetables,170459,"Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",20,,0.01,,0,h
+horseradish,хрен,,outside,173472,"Horseradish, prepared",10,,0,,0,h
+pickled_mushrooms,маринованные грибы,грибы маринованные;опята,vegetables,169254,"Mushrooms, canned, drained solids",60,,0.08,,0,m
+red_caviar,красная икра,икра,protein,174188,"Fish, caviar, black and red, granular",15,,0.01,processed,0,m
+chicken_wings,куриные крылья,крылышки;крылья,protein,173630,"Chicken, broilers or fryers, wing, meat and skin, cooked, roasted",120,,0.2,,0,h
+chicken_drumstick,куриная голень,голень;ножки куриные,protein,172376,"Chicken, broilers or fryers, dark meat, drumstick, meat only, cooked, roasted",120,,0.25,,1,h
+beef_tongue,говяжий язык,язык,protein,170598,"Beef, variety meats and by-products, tongue, cooked, simmered",80,,0.12,,0,h
+gizzards,куриные желудки,желудочки,protein,171457,"Chicken, gizzard, all classes, cooked, simmered",100,,0.15,,1,h
+zander,судак,,protein,171997,"Fish, pike, walleye, cooked, dry heat",120,,0.25,,1,m
+carp,карп,карась,protein,174185,"Fish, carp, cooked, dry heat",120,,0.25,,1,h
+pike,щука,,protein,175127,"Fish, pike, northern, cooked, dry heat",120,,0.25,,1,h
+mussels,мидии,,protein,174217,"Mollusks, mussel, blue, cooked, moist heat",100,,0.15,,1,h
+corn_grits,кукурузная каша,кукурузная крупа;мамалыга,outside,171655,"Cereals, corn grits, white, regular and quick, enriched, cooked with water, without salt",200,,0.25,,0,m
+sorrel,щавель,,vegetables,170076,"Dock, raw",50,,0.06,,0,l
+kohlrabi,кольраби,,vegetables,168424,"Kohlrabi, raw",100,,0.12,,1,h
+corn_puffs,кукурузные палочки,,outside,167949,"Snacks, corn-based, extruded, puffs or twists, cheese-flavor",30,,0.03,processed,0,l
+canned_beans,консервированная фасоль,фасоль в томате,protein,175182,"Beans, baked, canned, plain or vegetarian",130,,0.2,,1,m
